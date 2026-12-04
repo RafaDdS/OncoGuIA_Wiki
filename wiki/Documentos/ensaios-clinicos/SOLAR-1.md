@@ -15,7 +15,7 @@ André F, Ciruelos EM, Juric D, Loibl S, Campone M, Mayer IA, et al. (2021 — r
 2021 (resultados finais de OS)
 
 ## Delineamento (Métodos):
-Estudo de fase III, randomizado 1:1, duplo-cego, controlado por placebo (NCT02437318). Incluiu homens e mulheres pós-menopausadas com [[Câncer de Mama (Visão Geral)|câncer de mama]] avançado [[Subtipo Luminal (RH+-HER2-)|RH+/HER2-]] com progressão durante ou após inibidor de aromatase, randomizados para alpelisibe (300 mg/dia) + [[Fulvestranto|fulvestranto]] ou placebo + fulvestranto. Análise final de [[Sobrevida Global (SG)|sobrevida global]] (OS) na coorte com mutação [[PIK3CA]] (n = 341), com limiar de eficácia pré-especificado (P ≤ 0,0161).
+Estudo de fase III, randomizado 1:1, duplo-cego, controlado por placebo (NCT02437318). Incluiu homens e mulheres pós-menopausadas com [[Câncer de Mama (Visão Geral)|câncer de mama]] avançado [[Subtipo Luminal (RH+-HER2-)|RH+/HER2-]] com progressão durante ou após inibidor de aromatase, randomizados para alpelisibe (300 mg/dia) + [[Fulvestranto|fulvestranto]] ou placebo + fulvestranto. Análise final de [[Sobrevida Global (SG)|sobrevida global]] (OS) na coorte com [[Mutação|mutação]] [[PIK3CA]] (n = 341), com limiar de eficácia pré-especificado (P ≤ 0,0161).
 
 ## Objetivos:
 Avaliar a eficácia de alpelisibe (inibidor de PI3Kα) em combinação com fulvestranto em tumores metastáticos [[Receptores Hormonais (RE-RP-RH)|RH]]+/[[HER2]]- com mutação PIK3CA, com foco nos resultados finais de sobrevida global.

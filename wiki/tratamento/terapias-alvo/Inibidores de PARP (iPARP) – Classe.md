@@ -27,11 +27,11 @@ Os **inibidores de PARP (iPARP)** — [[Olaparibe|olaparibe]] e talazoparibe —
 
 ## Mecanismo de Ação
 
-A PARP-1 e PARP-2 são enzimas que detectam e reparam quebras de fita simples no DNA. Quando inibidas por um iPARP, essas lesões persistem e colapsam na forquilha de replicação, gerando quebras de fita dupla. Em células normais, estas são reparadas por recombinação homóloga (dependente de BRCA1/2 e PALB2). Na ausência de BRCA funcional (tumoral), o reparo é ineficaz, levando ao acúmulo de dano genômico e apoptose.
+A PARP-1 e PARP-2 são enzimas que detectam e reparam quebras de fita simples no DNA. Quando inibidas por um iPARP, essas lesões persistem e colapsam na forquilha de replicação, gerando quebras de fita dupla. Em células normais, estas são reparadas por recombinação homóloga (dependente de BRCA1/2 e PALB2). Na ausência de BRCA funcional (tumoral), o reparo é ineficaz, levando ao acúmulo de dano genômico e [[Apoptose|apoptose]].
 
 ## Indicações em Câncer de Mama
 
-**Adjuvante (doença localizada de alto risco)** : olaparibe por 1 ano para portadoras de mutação germinativa BRCA1/2 com [[Doença Residual|doença residual]] pós-neoadjuvância ou com tumor ≥ T2 ou [[Linfonodo Positivo (N+-LFN)|N+]] (OlympiA). Em 4 anos, o ganho absoluto em SG foi de 3,4% (89,8% vs 86,4%, HR 0,68). A indicação abrange tanto [[TNBC (Triplo-Negativo)|TNBC]] quanto [[Receptores Hormonais (RE-RP-RH)|RH]]+/[[HER2]]− ([[Sociedade Brasileira de Oncologia Clínica (SBOC)|SBOC]] 2026, NE ALTO/FR FORTE).
+**Adjuvante (doença localizada de alto risco)** : olaparibe por 1 ano para portadoras de [[Mutação|mutação]] germinativa BRCA1/2 com [[Doença Residual|doença residual]] pós-neoadjuvância ou com tumor ≥ T2 ou [[Linfonodo Positivo (N+-LFN)|N+]] (OlympiA). Em 4 anos, o ganho absoluto em SG foi de 3,4% (89,8% vs 86,4%, HR 0,68). A indicação abrange tanto [[TNBC (Triplo-Negativo)|TNBC]] quanto [[Receptores Hormonais (RE-RP-RH)|RH]]+/[[HER2]]− ([[Sociedade Brasileira de Oncologia Clínica (SBOC)|SBOC]] 2026, NE ALTO/FR FORTE).
 
 **Metastático**: olaparibe (OlympiAD, PFS 7,0 vs 4,2 meses, HR 0,58) e talazoparibe (EMBRACA, PFS 8,6 vs 5,6 meses, HR 0,54) são opções para pacientes com mutação germinativa BRCA1/2, após progressão a [[tratamento/quimioterapia/index|quimioterapia]] ou hormonioterapia. O olaparibe também é ativo em portadoras de mutação germinativa PALB2 (TBCRC 048). Ambos são bem tolerados, com fadiga, náusea e anemia como eventos adversos mais comuns, sem alopecia significativa.
 

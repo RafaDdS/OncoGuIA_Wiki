@@ -9,7 +9,7 @@ status: "draft"
 # Create-X
 
 ## Delineamento (Métodos):
-Estudo randomizado de fase III (JBCRG-04, identificador do estudo: Japão/Coréia) que incluiu **910 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial [[HER2|HER2-negativo]] e carcinoma invasivo residual após [[tratamento/quimioterapia/index|quimioterapia]] neoadjuvante contendo antraciclina, taxano ou ambos. As pacientes foram randomizadas para tratamento pós-operatório padrão com ou sem a adição de [[Capecitabina|capecitabina]]. Endpoint primário: sobrevida livre de doença (SLD); endpoints secundários incluíram [[Sobrevida Global (SG)|sobrevida global (SG)]].
+Estudo randomizado de fase III (JBCRG-04, identificador do estudo: Japão/Coréia) que incluiu **910 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial [[HER2]]-negativo e carcinoma invasivo residual após [[tratamento/quimioterapia/index|quimioterapia]] neoadjuvante contendo antraciclina, taxano ou ambos. As pacientes foram randomizadas para tratamento pós-operatório padrão com ou sem a adição de [[Capecitabina|capecitabina]]. Endpoint primário: sobrevida livre de doença (SLD); endpoints secundários incluíram [[Sobrevida Global (SG)|sobrevida global (SG)]].
 
 ## Objetivos:
 Avaliar se a adição de capecitabina adjuvante após quimioterapia neoadjuvante melhora a SLD e a SG em pacientes com [[Doença Residual|doença residual]] invasiva HER2-negativa.

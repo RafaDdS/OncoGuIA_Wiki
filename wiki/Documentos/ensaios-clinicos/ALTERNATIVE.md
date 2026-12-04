@@ -15,10 +15,10 @@ Johnston SRD, Hegg R, Im SA, Park IH, Burdaeva O, Kurteva G, et al. (2018)
 2018
 
 ## Delineamento (Métodos):
-Estudo de fase III, multicêntrico, randomizado 1:1:1 (NCT01160211). Randomizou **355 pacientes** na pós-menopausa com [[Câncer de Mama (Visão Geral)|câncer de mama]] metastático [[HER2|HER2+]]/[[Receptores Hormonais (RE-RP-RH)|RH]]+ previamente tratadas com [[tratamento/terapia-endocrina/index|terapia endócrina]] e com [[Trastuzumabe|trastuzumabe]] (neo)adjuvante ou de primeira linha, sem [[tratamento/quimioterapia/index|quimioterapia]] pretendida, para receber lapatinibe + trastuzumabe + IA, trastuzumabe + IA ou lapatinibe + IA. Endpoint primário: [[Sobrevida Livre de Progressão (SLP)|sobrevida livre de progressão (SLP)]] (avaliada por investigador) comparando lapatinibe + trastuzumabe + IA versus trastuzumabe + IA.
+Estudo de fase III, multicêntrico, randomizado 1:1:1 (NCT01160211). Randomizou **355 pacientes** na pós-menopausa com [[Câncer de Mama (Visão Geral)|câncer de mama]] metastático [[Subtipo HER2-positivo|HER2+]]/[[Receptores Hormonais (RE-RP-RH)|RH]]+ previamente tratadas com [[tratamento/terapia-endocrina/index|terapia endócrina]] e com [[Trastuzumabe|trastuzumabe]] (neo)adjuvante ou de primeira linha, sem [[tratamento/quimioterapia/index|quimioterapia]] pretendida, para receber lapatinibe + trastuzumabe + IA, trastuzumabe + IA ou lapatinibe + IA. Endpoint primário: [[Sobrevida Livre de Progressão (SLP)|sobrevida livre de progressão (SLP)]] (avaliada por investigador) comparando lapatinibe + trastuzumabe + IA versus trastuzumabe + IA.
 
 ## Objetivos:
-Avaliar se o duplo bloqueio HER2 com lapatinibe + trastuzumabe combinado a inibidor de aromatase (IA) é superior a trastuzumabe + IA em SLP em pacientes na pós-menopausa com [[doenca-metastatica/index|doença metastática]] HER2+/RH+.
+Avaliar se o duplo bloqueio [[HER2]] com lapatinibe + trastuzumabe combinado a inibidor de aromatase (IA) é superior a trastuzumabe + IA em SLP em pacientes na pós-menopausa com [[doenca-metastatica/index|doença metastática]] HER2+/RH+.
 
 ## Resultados e Impacto Clínico:
 - **SLP (endpoint primário):** mediana de 11,0 vs 5,7 meses com lapatinibe + trastuzumabe + IA versus trastuzumabe + IA (HR 0,62; IC 95% 0,45–0,88; P = 0,0064). Benefício consistente nos subgrupos pré-especificados.

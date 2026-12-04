@@ -17,10 +17,10 @@ Pivot X, Romieu G, Debled M, Pierga JY, Kerbrat P, Bachelot T, et al. (2019)
 2019
 
 ## Delineamento (Métodos):
-Estudo de fase III, aberto, multicêntrico (156 centros na França), randomizado, de não-inferioridade (NCT00381901). Randomizou **3.384 pacientes** (1.691 para 12 meses; 1.693 para 6 meses; 1.690 por grupo na análise ITT após exclusões) com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial não metastático operável [[HER2|HER2-positivo]], com linfonodos positivos ou negativos e tumor ≥10 mm, que receberam ≥4 ciclos de [[tratamento/quimioterapia/index|quimioterapia]] e iniciaram [[Trastuzumabe|trastuzumabe]] adjuvante. A randomização ocorreu entre o 3º e o 6º mês de trastuzumabe, estratificada por quimioterapia concomitante/sequencial, status do receptor de estrogênio e centro. Endpoint primário: não-inferioridade em sobrevida livre de doença (SLD) na população ITT, com margem pré-especificada de HR 1,15.
+Estudo de fase III, aberto, multicêntrico (156 centros na França), randomizado, de não-inferioridade (NCT00381901). Randomizou **3.384 pacientes** (1.691 para 12 meses; 1.693 para 6 meses; 1.690 por grupo na análise ITT após exclusões) com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial não metastático operável [[Subtipo HER2-positivo|HER2-positivo]], com linfonodos positivos ou negativos e tumor ≥10 mm, que receberam ≥4 ciclos de [[tratamento/quimioterapia/index|quimioterapia]] e iniciaram [[Trastuzumabe|trastuzumabe]] adjuvante. A randomização ocorreu entre o 3º e o 6º mês de trastuzumabe, estratificada por quimioterapia concomitante/sequencial, status do receptor de estrogênio e centro. Endpoint primário: não-inferioridade em sobrevida livre de doença (SLD) na população ITT, com margem pré-especificada de HR 1,15.
 
 ## Objetivos:
-Comparar 6 meses versus 12 meses de trastuzumabe adjuvante em pacientes com câncer de mama inicial HER2-positivo, para determinar se a duração menor seria não inferior ao padrão de 12 meses.
+Comparar 6 meses versus 12 meses de trastuzumabe adjuvante em pacientes com câncer de mama inicial [[HER2]]-positivo, para determinar se a duração menor seria não inferior ao padrão de 12 meses.
 
 ## Resultados e Impacto Clínico:
 

@@ -15,10 +15,10 @@ Dieras V, Curigliano G, Martin M, et al. (2026)
 2026 (análise primária)
 
 ## Delineamento (Métodos):
-Estudo de fase III, multicêntrico, randomizado 1:1, duplo-cego (NCT05132582). Randomizou **654 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] metastático [[HER2|HER2-positivo]] confirmado centralmente, sem evidência de progressão após terapia de indução e sem ou com metástases cerebrais assintomáticas, para tucatinibe 300 mg 2x/dia (n=326) ou placebo (n=328) em combinação com [[Trastuzumabe|trastuzumabe]] e [[Pertuzumabe|pertuzumabe]] como manutenção de primeira linha. Endpoint primário: [[Sobrevida Livre de Progressão (SLP)|sobrevida livre de progressão (SLP)]] por avaliação do investigador; desfechos secundários: [[Sobrevida Global (SG)|sobrevida global (SG)]], SLP por revisão central, SLP do sistema nervoso central e segurança.
+Estudo de fase III, multicêntrico, randomizado 1:1, duplo-cego (NCT05132582). Randomizou **654 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] metastático [[Subtipo HER2-positivo|HER2-positivo]] confirmado centralmente, sem evidência de progressão após terapia de indução e sem ou com metástases cerebrais assintomáticas, para tucatinibe 300 mg 2x/dia (n=326) ou placebo (n=328) em combinação com [[Trastuzumabe|trastuzumabe]] e [[Pertuzumabe|pertuzumabe]] como manutenção de primeira linha. Endpoint primário: [[Sobrevida Livre de Progressão (SLP)|sobrevida livre de progressão (SLP)]] por avaliação do investigador; desfechos secundários: [[Sobrevida Global (SG)|sobrevida global (SG)]], SLP por revisão central, SLP do sistema nervoso central e segurança.
 
 ## Objetivos:
-Avaliar se a adição de tucatinibe ao trastuzumabe + pertuzumabe melhora a SLP como manutenção de primeira linha em HER2-positivo metastático, incluindo o subgrupo com metástases cerebrais.
+Avaliar se a adição de tucatinibe ao trastuzumabe + pertuzumabe melhora a SLP como manutenção de primeira linha em [[HER2]]-positivo metastático, incluindo o subgrupo com metástases cerebrais.
 
 ## Resultados e Impacto Clínico:
 

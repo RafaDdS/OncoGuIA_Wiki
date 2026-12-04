@@ -17,7 +17,7 @@ Perez EA, Suman VJ, Davidson NE, Gralow JR, Kaufman PA, et al. (2011) / Romond E
 2005 (análise conjunta) / 2011 (sequencial vs concomitante)
 
 ## Delineamento (Métodos):
-Ensaio de fase III randomizado do NCCTG (North Central Cancer Treatment Group) em pacientes com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial invasivo estágios I-III [[HER2|HER2-positivo]]. Todos receberam [[AC (Doxorrubicina + Ciclofosfamida)|AC]] a cada 3 semanas por 4 ciclos, seguido de paclitaxel semanal por 12 semanas, randomizados para:
+Ensaio de fase III randomizado do NCCTG (North Central Cancer Treatment Group) em pacientes com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial invasivo estágios I-III [[Subtipo HER2-positivo|HER2-positivo]]. Todos receberam [[AC (Doxorrubicina + Ciclofosfamida)|AC]] a cada 3 semanas por 4 ciclos, seguido de paclitaxel semanal por 12 semanas, randomizados para:
 - **Braço A:** sem [[Trastuzumabe|trastuzumabe]] (controle).
 - **Braço B:** trastuzumabe **sequencial** (após o paclitaxel, semanal por 52 semanas).
 - **Braço C:** trastuzumabe **concomitante** ao paclitaxel (12 semanas) seguido de trastuzumabe por 40 semanas.
@@ -39,7 +39,7 @@ Determinar se o trastuzumabe adjuvante melhora a sobrevida livre de doença (SLD
 - Adição de trastuzumabe → **melhora de 37% na [[Sobrevida Global (SG)|SG]]** (HR 0,63; IC 95% 0,54–0,73), com benefício duradouro.
 
 ## Impacto Clínico:
-Demonstrou que o **trastuzumabe concomitante ao taxano** é superior ao regime sequencial, tornando-se o padrão de adjuvância em HER2+. Em conjunto com o NSABP B-31, estabeleceu o papel do trastuzumabe adjuvante por 1 ano.
+Demonstrou que o **trastuzumabe concomitante ao taxano** é superior ao regime sequencial, tornando-se o padrão de adjuvância em [[HER2]]+. Em conjunto com o NSABP B-31, estabeleceu o papel do trastuzumabe adjuvante por 1 ano.
 
 ## Referências
 

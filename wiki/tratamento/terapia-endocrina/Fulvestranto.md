@@ -25,7 +25,7 @@ O fulvestranto liga-se ao RE com afinidade ~89% da do estradiol, induzindo mudan
 ## Indicações
 
 - **Primeira linha metastática**: em combinação com [[Inibidores de CDK4-6 (iCDK4-6) – Classe|iCDK4/6]] ([[Ribociclibe|ribociclibe]], [[Palbociclibe|palbociclibe]], [[Abemaciclibe|abemaciclibe]]) como alternativa ao IA + iCDK4/6 (NE ALTO/FR FORTE, [[Sociedade Brasileira de Oncologia Clínica (SBOC)|SBOC]])
-- **Primeira linha (mutação [[PIK3CA]] com [[Resistência Endócrina|resistência endócrina]])**: terapia tripla fulvestranto + palbociclibe + inavolisibe ([[INAVO120]] — PFS HR 0,43) (NE ALTO/FR FORTE, SBOC)
+- **Primeira linha ([[Mutação|mutação]] [[PIK3CA]] com [[Resistência Endócrina|resistência endócrina]])**: terapia tripla fulvestranto + palbociclibe + inavolisibe ([[INAVO120]] — PFS HR 0,43) (NE ALTO/FR FORTE, SBOC)
 - **Segunda linha**: combinação com [[Capivasertibe (Inibidor de AKT)|capivasertibe]] ([[CAPItello-291]] — PFS HR 0,50 em via PIK3CA/AKT/PTEN alterada) (NE ALTO/FR FORTE, SBOC)
 - **Segunda linha**: combinação com [[Everolimo (Inibidor de mTOR)|everolimo]] ([[BOLERO-2]]) ou alpelisibe ([[SOLAR-1]]) (NE ALTO/FR FORTE, SBOC)
 - **Monoterapia**: alternativa para pacientes selecionadas com doença de baixo volume e sem indicação de iCDK4/6

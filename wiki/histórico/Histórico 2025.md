@@ -25,7 +25,7 @@ As [[Documentos/diretrizes/index|diretrizes]] da [[Sociedade Brasileira de Oncol
 
 - **Ultrassom de mamas/axilas**: Formalmente recomendado com **NE ALTO/FR FORTE** para [[estadiamento/index|estadiamento]] locorregional (antes era apenas citado como opção).
 - **[[Mamotomia]]**: Incluída como técnica alternativa para lesões não palpáveis (antes não mencionada).
-- **Biomarcadores**: Avaliação de **TILs** ([[Linfócitos Infiltrantes Tumorais (TILs)|linfócitos infiltrantes tumorais]]) passa a ser recomendada para subtipos TNBC e [[HER2|HER2+]] (NE ALTO). **[[PD-L1]] não é indicado** na doença inicial (NE ALTO).
+- **Biomarcadores**: Avaliação de **TILs** ([[Linfócitos Infiltrantes Tumorais (TILs)|linfócitos infiltrantes tumorais]]) passa a ser recomendada para subtipos TNBC e [[Subtipo HER2-positivo|HER2+]] (NE ALTO). **[[PD-L1]] não é indicado** na doença inicial (NE ALTO).
 - **RM de mamas**: Recomendação formal em casos específicos (jovens, mamas densas, lobular, multicêntrico, neoadjuvância, discrepância clínico-radiológica).
 - **[[PET-CT|PET/CT-FES]]**: Mencionado para casos selecionados de tumores [[Receptores Hormonais (RE-RP-RH)|RE]]+ de baixo grau/histologia lobular (NE FRACA/FR FRACA).
 - **[[Intervalos Assistenciais|Intervalos assistenciais]]**: Nova seção recomendando monitoramento de atrasos evitáveis como indicador de qualidade.
@@ -68,7 +68,7 @@ As [[Documentos/diretrizes/index|diretrizes]] da [[Sociedade Brasileira de Oncol
 
 ### 5.2. HER2+
 - **1ª linha**: Estudo DESTINY-Breast09 (T-DXd + pertuzumabe) mostra benefício em SLP (HR 0,56) – sem aprovação.
-- **Manutenção**: Novas estratégias – **[[PATINA]]** (palbociclibe + HT + anti-HER2) e **[[HER2CLIMB-05]]** (tucatinibe + HP) – com ganhos significativos de SLP (sem aprovação no Brasil).
+- **Manutenção**: Novas estratégias – **[[PATINA]]** (palbociclibe + HT + anti-[[HER2]]) e **[[HER2CLIMB-05]]** (tucatinibe + HP) – com ganhos significativos de SLP (sem aprovação no Brasil).
 
 ### 5.3. Triplo-negativo
 - **1ª linha (PD-L1 <10)**: **Datopotamabe deruxtecana (Dato-DXd)** como opção preferencial ([[TROPION-Breast02]]) – ainda sem aprovação na Anvisa para TNBC; a aprovação brasileira do Dato-DXd refere-se ao contexto [[Subtipo Luminal (RH+-HER2-)|RH+/HER2-]] ([[TROPION-Breast01]]).

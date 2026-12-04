@@ -21,13 +21,13 @@ Esta página descreve o panorama do tratamento do [[Câncer de Mama (Visão Gera
   - 1ª linha: IA + [[Inibidores de CDK4-6 (iCDK4-6) – Classe|iCDK4/6]] ([[Palbociclibe|palbociclibe]], [[Ribociclibe|ribociclibe]] ou [[Abemaciclibe|abemaciclibe]]) – padrão universal.
   - 2ª linha: [[Fulvestranto|fulvestranto]] + iCDK4/6 (se não usado antes), [[Everolimo (Inibidor de mTOR)|everolimo]] + exemestano, ou alpelisibe + fulvestranto (se [[PIK3CA]] mutado).
   - [[Capivasertibe (Inibidor de AKT)|Capivasertibe]] + fulvestranto (para alterações em AKT/PIK3CA/PTEN) era opção emergente.
-- **HER2+**:
+- **[[Subtipo HER2-positivo|HER2+]]**:
   - 1ª linha: [[Trastuzumabe|trastuzumabe]] + [[Pertuzumabe|pertuzumabe]] + taxano ([[CLEOPATRA]]).
   - 2ª linha: [[T-DXd (Trastuzumabe Deruxtecana)|T-DXd]] ([[DESTINY-Breast03]]) – padrão após progressão a trastuzumabe.
   - Linhas subsequentes: [[T-DM1 (Trastuzumabe Emtansina)|T-DM1]], lapatinibe + [[Capecitabina|capecitabina]], trastuzumabe + capecitabina.
 - **[[TNBC (Triplo-Negativo)|Triplo-negativo]]**:
   - 1ª linha: QT (se [[PD-L1]] <10) ou [[Pembrolizumabe|pembrolizumabe]] + QT (se PD-L1 ≥10).
-  - Linhas subsequentes: sacituzumabe govitecana ([[ASCENT]]) ou T-DXd (se [[HER2|HER2-low]]).
+  - Linhas subsequentes: sacituzumabe govitecana ([[ASCENT]]) ou T-DXd (se [[HER2-low e HER2-ultralow|HER2-low]]).
 
 ## Mudanças em 2026
 
@@ -35,7 +35,7 @@ Esta página descreve o panorama do tratamento do [[Câncer de Mama (Visão Gera
 
 #### 1ª linha – nova opção para PIK3CA mutado com resistência endócrina
 - **2025**: IA + iCDK4/6 (padrão universal).
-- **2026**: Para pacientes com **mutação PIK3CA** e **recidiva durante ou até 12 meses do fim da adjuvância**, opção preferencial: **Inavolisibe + Palbociclibe + Fulvestranto** ([[INAVO120]]).
+- **2026**: Para pacientes com **[[Mutação|mutação]] PIK3CA** e **recidiva durante ou até 12 meses do fim da adjuvância**, opção preferencial: **Inavolisibe + Palbociclibe + Fulvestranto** ([[INAVO120]]).
 - **Ganhos**: [[Sobrevida Livre de Progressão (SLP)|SLP]] 15 vs 7,3 meses (HR 0,43); [[Sobrevida Global (SG)|SG]] 34 vs 27 meses (HR 0,67). Toxicidades: hiperglicemia, estomatite, diarreia.
 
 #### Capivasertibe – esquema intermitente
@@ -62,7 +62,7 @@ Esta página descreve o panorama do tratamento do [[Câncer de Mama (Visão Gera
 
 #### 1ª linha (PD-L1 <10) – Datopotamabe deruxtecana (Dato-DXd)
 - **2025**: QT padrão (taxano, capecitabina, etc.).
-- **2026**: **Dato-DXd** passa a ser opção preferencial ([[TROPION-Breast02]]), com ganho de SLP (10,8 vs 5,6 meses) e SG (23,7 vs 18,7 meses). *Nota: a eficácia aqui refere-se à 1ª linha do TNBC (TROPION-Breast02); a aprovação na Anvisa do Dato-DXd citada pela diretriz é no contexto [[Receptores Hormonais (RE-RP-RH)|RH]]+/HER2- ([[TROPION-Breast01]]).*
+- **2026**: **Dato-DXd** passa a ser opção preferencial ([[TROPION-Breast02]]), com ganho de SLP (10,8 vs 5,6 meses) e SG (23,7 vs 18,7 meses). *Nota: a eficácia aqui refere-se à 1ª linha do TNBC (TROPION-Breast02); a aprovação na Anvisa do Dato-DXd citada pela diretriz é no contexto [[Receptores Hormonais (RE-RP-RH)|RH]]+/[[HER2]]- ([[TROPION-Breast01]]).*
 
 #### 1ª linha com imunoterapia – novos dados
 - **2025**: Pembrolizumabe + QT para CPS ≥10.

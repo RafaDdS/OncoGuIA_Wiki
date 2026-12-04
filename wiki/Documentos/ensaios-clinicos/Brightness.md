@@ -18,7 +18,7 @@ Loibl S, O'Shaughnessy J, Untch M, Sikov WM, Rugo HS, McKee MD, et al.
 2018
 
 ## Delineamento (Métodos):
-Ensaio de fase III randomizado, duplo-cego, controlado por placebo (BrighTNess), em 145 centros de 15 países, com **634 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] [[TNBC (Triplo-Negativo)|triplo-negativo (TNBC)]] estádio clínico II-III, sem tratamento prévio. Randomização 2:1:1 (estratificada por status de mutação germinativa BRCA, estádio nodal e esquema planejado de [[AC (Doxorrubicina + Ciclofosfamida)|AC]]) para três braços no segmento 1:
+Ensaio de fase III randomizado, duplo-cego, controlado por placebo (BrighTNess), em 145 centros de 15 países, com **634 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] [[TNBC (Triplo-Negativo)|triplo-negativo (TNBC)]] estádio clínico II-III, sem tratamento prévio. Randomização 2:1:1 (estratificada por status de [[Mutação|mutação]] germinativa BRCA, estádio nodal e esquema planejado de [[AC (Doxorrubicina + Ciclofosfamida)|AC]]) para três braços no segmento 1:
 - **Paclitaxel + [[Carboplatina]] + Veliparibe** (n=316).
 - **Paclitaxel + Carboplatina + placebo** (n=160).
 - **Paclitaxel + placebo da carboplatina + placebo do veliparibe** (n=158).

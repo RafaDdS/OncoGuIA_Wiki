@@ -15,10 +15,10 @@ von Minckwitz G, Huang CS, Mano MS, et al. (2019) / Geyer CE, Untch M, Huang CS,
 2019 (análise primária) e 2025 (resultados definitivos de SG)
 
 ## Delineamento (Métodos):
-Estudo de fase III, multicêntrico, aberto, randomizado 1:1 (NCT01772472). Randomizou **1.486 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial [[HER2|HER2-positivo]] com doença invasiva residual na mama ou axila após [[Tratamento Neoadjuvante (Conceito)|tratamento neoadjuvante]] à base de taxano (± antraciclina) com [[Trastuzumabe|trastuzumabe]], para receber adjuvante [[T-DM1 (Trastuzumabe Emtansina)|T-DM1]] ou trastuzumabe por 14 ciclos. Endpoint primário: sobrevida livre de doença invasiva (SLDi).
+Estudo de fase III, multicêntrico, aberto, randomizado 1:1 (NCT01772472). Randomizou **1.486 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial [[Subtipo HER2-positivo|HER2-positivo]] com doença invasiva residual na mama ou axila após [[Tratamento Neoadjuvante (Conceito)|tratamento neoadjuvante]] à base de taxano (± antraciclina) com [[Trastuzumabe|trastuzumabe]], para receber adjuvante [[T-DM1 (Trastuzumabe Emtansina)|T-DM1]] ou trastuzumabe por 14 ciclos. Endpoint primário: sobrevida livre de doença invasiva (SLDi).
 
 ## Objetivos:
-Avaliar se T-DM1 adjuvante é superior ao trastuzumabe em melhorar a SLDi em pacientes com doença invasiva residual após [[tratamento/quimioterapia/index|quimioterapia]] neoadjuvante para câncer de mama HER2-positivo, além de avaliar [[Sobrevida Global (SG)|sobrevida global (SG)]] e segurança.
+Avaliar se T-DM1 adjuvante é superior ao trastuzumabe em melhorar a SLDi em pacientes com doença invasiva residual após [[tratamento/quimioterapia/index|quimioterapia]] neoadjuvante para câncer de mama [[HER2]]-positivo, além de avaliar [[Sobrevida Global (SG)|sobrevida global (SG)]] e segurança.
 
 ## Resultados e Impacto Clínico:
 

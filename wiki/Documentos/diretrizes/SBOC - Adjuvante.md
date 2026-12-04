@@ -19,14 +19,14 @@ status: "draft"
 
 ## Visão Geral e Recomendações Práticas
 
-O [[Câncer de Mama (Visão Geral)|câncer de mama]] é uma doença heterogênea que apresenta variáveis espectros de agressividade de acordo com seus diferentes drivers oncogênicos e perfis de aberrações moleculares distintos. Nesse contexto, variáveis como o tamanho do tumor, o grau de diferenciação celular, o status HER2 e o número de linfonodos acometidos foram incorporados para estruturar algoritmos de predição ao benefício de tratamentos específicos com [[tratamento/quimioterapia/index|quimioterapia]] e hormonioterapia. Um exemplo é a ferramenta [[PREDICT|Predict]] (www.predict.nhs.uk), que auxilia na estimativa de benefício de tratamentos adjuvantes. Para pacientes com doença RH-positivo/HER2-negativa, a avaliação com painéis genéticos auxilia na decisão de [[Tratamento Adjuvante (Conceito)|tratamento adjuvante]].
+O [[Câncer de Mama (Visão Geral)|câncer de mama]] é uma doença heterogênea que apresenta variáveis espectros de agressividade de acordo com seus diferentes drivers oncogênicos e perfis de aberrações moleculares distintos. Nesse contexto, variáveis como o tamanho do tumor, o grau de diferenciação celular, o status [[HER2]] e o número de linfonodos acometidos foram incorporados para estruturar algoritmos de predição ao benefício de tratamentos específicos com [[tratamento/quimioterapia/index|quimioterapia]] e hormonioterapia. Um exemplo é a ferramenta [[PREDICT|Predict]] (www.predict.nhs.uk), que auxilia na estimativa de benefício de tratamentos adjuvantes. Para pacientes com doença RH-positivo/HER2-negativa, a avaliação com painéis genéticos auxilia na decisão de [[Tratamento Adjuvante (Conceito)|tratamento adjuvante]].
 
 ### Critérios para Indicação de Quimioterapia Adjuvante
 
 A quimioterapia adjuvante geralmente está indicada para pacientes com boa capacidade funcional nas seguintes circunstâncias:
 
 - **Tumores triplo-negativos e HER2-positivos** acima de 5 mm.
-- **Tumores RH-positivo/[[HER2|HER2-negativo]]** com [[Linfonodo Positivo (N+-LFN)|linfonodo positivo]] (macrometástase > 2 mm), exceto para pacientes na pós-menopausa com 1-3 linfonodos e risco genômico baixo.
+- **Tumores RH-positivo/HER2-negativo** com [[Linfonodo Positivo (N+-LFN)|linfonodo positivo]] (macrometástase > 2 mm), exceto para pacientes na pós-menopausa com 1-3 linfonodos e risco genômico baixo.
 - **Tumores RH-positivo/HER2-negativo** com linfonodo negativo se [[Alto Risco Clínico|alto risco clínico]] ou [[Alto Risco Genômico|alto risco genômico]]. Considera-se alto risco clínico: tumores a partir de 1 cm grau 3; tumores a partir de 2 cm grau 2-3; tumores a partir de 3 cm de qualquer grau. Além destes critérios, o status pré-menopausal, a [[Invasão Angiolinfática|invasão angiolinfática]], a baixa expressão dos [[Receptores Hormonais (RE-RP-RH)|receptores hormonais]] e [[Ki67]] elevado (≥ 20%) também estão associados a maior risco.
 
 Pacientes que podem ser tratadas sem quimioterapia adjuvante incluem aquelas com tumores menores que 5 mm ou linfonodo negativo sem outros fatores de mau prognóstico, bem como pacientes na pós-menopausa com até 3 linfonodos positivos e risco genômico baixo (NE ALTO/FR FORTE).
@@ -56,9 +56,9 @@ Deve-se ressaltar que os testes genômicos Oncotype Dx e Mammaprint não possuem
 **Subtipo [[TNBC (Triplo-Negativo)|Triplo-Negativo]]:**
 - **Quimioterapia preferencial**: ACdd → T semanal (ou Tdd); AC → T semanal (ou D); [[Carboplatina + Paclitaxel]] (NE ALTO/FR FORTE).
 - **Quimioterapia alternativa**: AC; TC; CMF "clássico"; CMF EV (NE MODERADO).
-- **Doença residual pós-neoadjuvância**: [[Capecitabina]] por 6-8 ciclos ([[Create-X]]) (NE ALTO/FR FORTE); Pacientes tratadas com [[Pembrolizumabe]] na neoadjuvância devem continuar por 9 ciclos (NE ALTO/FR FORTE); Olaparibe por 1 ano para portadoras de mutação BRCA e alto risco (NE ALTO/FR FORTE).
+- **Doença residual pós-neoadjuvância**: [[Capecitabina]] por 6-8 ciclos ([[Create-X]]) (NE ALTO/FR FORTE); Pacientes tratadas com [[Pembrolizumabe]] na neoadjuvância devem continuar por 9 ciclos (NE ALTO/FR FORTE); Olaparibe por 1 ano para portadoras de [[Mutação|mutação]] BRCA e alto risco (NE ALTO/FR FORTE).
 
-**Subtipo HER2-Positivo:**
+**[[Subtipo HER2-positivo|Subtipo HER2-Positivo]]:**
 - **Quimioterapia preferencial**: ACdd → [[TH - THP|TH]]; AC → TH; TCH (NE ALTO/FR FORTE).
 - **Quimioterapia alternativa**: TH (NE MODERADO/FR FORTE).
 - **Doença residual pós-neoadjuvância**: [[T-DM1 (Trastuzumabe Emtansina)|T-DM1]] por 14 ciclos (NE ALTO/FR FORTE).

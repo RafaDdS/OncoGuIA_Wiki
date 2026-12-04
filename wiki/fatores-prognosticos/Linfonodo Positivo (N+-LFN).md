@@ -41,4 +41,4 @@ O número de linfonodos positivos influencia diretamente as seguintes decisões:
 
 ## Prognóstico
 
-A sobrevida em 10 anos diminui progressivamente com o aumento do número de linfonodos comprometidos: ~75% em N0, ~55% em N1 (1–3), ~35% em N2 (4–9) e ~20% em N3 (≥ 10), conforme dados do [[EBCTCG (Atlas 2005)|EBCTCG]] e do SEER. O prognóstico é modulado pelo subtipo molecular: pacientes [[Receptores Hormonais (RE-RP-RH)|RH]]+/HER2− N+ com baixo risco genômico têm prognóstico mais favorável, enquanto pacientes TNBC N+ e [[HER2|HER2+]] N+ apresentam maior risco de recidiva precoce.
+A sobrevida em 10 anos diminui progressivamente com o aumento do número de linfonodos comprometidos: ~75% em N0, ~55% em N1 (1–3), ~35% em N2 (4–9) e ~20% em N3 (≥ 10), conforme dados do [[EBCTCG (Atlas 2005)|EBCTCG]] e do SEER. O prognóstico é modulado pelo subtipo molecular: pacientes [[Receptores Hormonais (RE-RP-RH)|RH]]+/[[HER2]]− N+ com baixo risco genômico têm prognóstico mais favorável, enquanto pacientes TNBC N+ e [[Subtipo HER2-positivo|HER2+]] N+ apresentam maior risco de recidiva precoce.

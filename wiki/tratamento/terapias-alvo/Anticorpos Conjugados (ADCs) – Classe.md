@@ -22,16 +22,16 @@ Um ADC é composto por três elementos: o **anticorpo monoclonal** que reconhece
 
 ## Mecanismo de Ação
 
-O ADC liga-se ao antígeno de superfície celular, é internalizado por endocitose mediada por receptor e, no interior do endossoma/lisossoma, o linker é clivado, liberando o payload ativo. Este então atua em seu alvo intracelular (microtúbulos ou DNA), induzindo apoptose. Em ADCs com payload lipofílico e linker clivável, o efeito **bystander** permite que o fármaco difunda-se para células adjacentes que não expressam o antígeno alvo, ampliando o espectro de ação.
+O ADC liga-se ao antígeno de superfície celular, é internalizado por endocitose mediada por receptor e, no interior do endossoma/lisossoma, o linker é clivado, liberando o payload ativo. Este então atua em seu alvo intracelular (microtúbulos ou DNA), induzindo [[Apoptose|apoptose]]. Em ADCs com payload lipofílico e linker clivável, o efeito **bystander** permite que o fármaco difunda-se para células adjacentes que não expressam o antígeno alvo, ampliando o espectro de ação.
 
 ## Evidências por ADC
 
 | ADC | Estudo pivotal | Cenário | Resultado principal |
 |-----|---------------|---------|-------------------|
-| **[[T-DM1 (Trastuzumabe Emtansina)|T-DM1]]** | EMILIA (NEJM 2012) | 2ª linha HER2+ metastático | PFS 9,6 vs 6,4m (HR 0,65); [[Sobrevida Global (SG)|SG]] 30,9 vs 25,1m |
+| **[[T-DM1 (Trastuzumabe Emtansina)|T-DM1]]** | EMILIA (NEJM 2012) | 2ª linha [[Subtipo HER2-positivo|HER2+]] metastático | PFS 9,6 vs 6,4m (HR 0,65); [[Sobrevida Global (SG)|SG]] 30,9 vs 25,1m |
 | **T-DM1** | [[KATHERINE]] (NEJM 2018) | [[Doença Residual|Doença residual]] pós-neoadj | SLD HR 0,50; SG +4,7% em 7a |
-| **T-DXd** | [[DESTINY-Breast03]] (Lancet 2023) | 2ª linha HER2+ metastático | [[Sobrevida Livre de Progressão (SLP)|SLP]] 29 vs 7,2m (HR 0,30); SG 52,6 vs 42,7m (HR 0,73) |
-| **T-DXd** | [[DESTINY-Breast04]] (NEJM 2022) | [[HER2|HER2-low]] metastático | PFS 10,1 vs 5,4m (HR 0,51) |
+| **T-DXd** | [[DESTINY-Breast03]] (Lancet 2023) | 2ª linha [[HER2]]+ metastático | [[Sobrevida Livre de Progressão (SLP)|SLP]] 29 vs 7,2m (HR 0,30); SG 52,6 vs 42,7m (HR 0,73) |
+| **T-DXd** | [[DESTINY-Breast04]] (NEJM 2022) | [[HER2-low e HER2-ultralow|HER2-low]] metastático | PFS 10,1 vs 5,4m (HR 0,51) |
 | **Sacituzumabe govitecana** | [[ASCENT]] (NEJM 2021) | [[TNBC (Triplo-Negativo)|TNBC]] metastático após ≥ 1 linha | PFS 4,8 vs 1,7m (HR 0,51); SG 11,8 vs 6,9m |
 | **Sacituzumabe govitecana** | [[TROPiCS-02]] (JCO 2022) | [[Receptores Hormonais (RE-RP-RH)|RH]]+ metastático ≥ 2L QT | PFS 5,5 vs 4,0m (HR 0,66) |
 | **Datopotamabe deruxtecana** | [[TROPION-Breast01]] (2024) | RH+ metastático ≥ 1L QT | PFS 6,9 vs 4,9m (HR 0,63) |

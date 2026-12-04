@@ -9,7 +9,7 @@ status: "draft"
 # DESTINY-Breast04
 
 ## Delineamento (Métodos):
-Estudo randomizado de fase III (NCT03734029) que incluiu **557 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] metastático "HER2-low" que haviam recebido uma ou duas linhas prévias de [[tratamento/quimioterapia/index|quimioterapia]]. "Baixa expressão de HER2" foi definida como escore 1+ por imunohistoquímica ([[Imuno-histoquímica (IHQ)|IHQ]]) ou escore 2+ com hibridização in situ (ISH) negativa. As pacientes foram randomizadas em proporção 2:1 para receber T-DXd ([[T-DXd (Trastuzumabe Deruxtecana)|trastuzumabe-deruxtecana]]) ou quimioterapia à escolha do médico. Endpoint primário: [[Sobrevida Livre de Progressão (SLP)|sobrevida livre de progressão (SLP)]] na coorte [[Receptores Hormonais (RE-RP-RH)|RH]]-positiva; endpoints secundários-chave incluíram SLP em todas as pacientes e [[Sobrevida Global (SG)|sobrevida global (SG)]] nas coortes RH-positiva e global.
+Estudo randomizado de fase III (NCT03734029) que incluiu **557 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] metastático "[[HER2-low e HER2-ultralow|HER2-low]]" que haviam recebido uma ou duas linhas prévias de [[tratamento/quimioterapia/index|quimioterapia]]. "Baixa expressão de [[HER2]]" foi definida como escore 1+ por imunohistoquímica ([[Imuno-histoquímica (IHQ)|IHQ]]) ou escore 2+ com hibridização in situ (ISH) negativa. As pacientes foram randomizadas em proporção 2:1 para receber T-DXd ([[T-DXd (Trastuzumabe Deruxtecana)|trastuzumabe-deruxtecana]]) ou quimioterapia à escolha do médico. Endpoint primário: [[Sobrevida Livre de Progressão (SLP)|sobrevida livre de progressão (SLP)]] na coorte [[Receptores Hormonais (RE-RP-RH)|RH]]-positiva; endpoints secundários-chave incluíram SLP em todas as pacientes e [[Sobrevida Global (SG)|sobrevida global (SG)]] nas coortes RH-positiva e global.
 
 ## Objetivos:
 Avaliar a eficácia de T-DXd em pacientes com câncer de mama metastático HER2-low, doença antes não-alvo das terapias anti-HER2 convencionais.
@@ -20,7 +20,7 @@ Avaliar a eficácia de T-DXd em pacientes com câncer de mama metastático HER2-
 - T-DXd resultou em sobrevida livre de progressão e sobrevida global significativamente mais longas que a quimioterapia à escolha do médico na população estudada.
 
 ## Impacto Clínico:
-Estabeleceu "HER2-low" como uma entidade clínica tratável e alvo, ampliando o uso de T-DXd para além do câncer de mama [[HER2|HER2-positivo]], com ganhos de SLP e SG sobre a quimioterapia padrão, especialmente em tumores RH-positivos.
+Estabeleceu "HER2-low" como uma entidade clínica tratável e alvo, ampliando o uso de T-DXd para além do câncer de mama [[Subtipo HER2-positivo|HER2-positivo]], com ganhos de SLP e SG sobre a quimioterapia padrão, especialmente em tumores RH-positivos.
 
 ## Referências
 

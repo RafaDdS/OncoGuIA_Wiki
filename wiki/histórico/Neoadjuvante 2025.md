@@ -17,12 +17,12 @@ Esta página descreve o panorama do [[Tratamento Neoadjuvante (Conceito)|tratame
 
 ## Em 2025 (Contexto)
 
-- **Indicações gerais**: Neoadjuvância era padrão para tumores localmente avançados, [[HER2|HER2+]] e TNBC [[Estádios (0–IV)|estádios]] II-III. Para luminais, era indicada principalmente para downstaging.
+- **Indicações gerais**: Neoadjuvância era padrão para tumores localmente avançados, [[Subtipo HER2-positivo|HER2+]] e TNBC [[Estádios (0–IV)|estádios]] II-III. Para luminais, era indicada principalmente para downstaging.
 - **[[TNBC (Triplo-Negativo)|Triplo-negativo]]**:
   - QT com antraciclina + taxano + [[Carboplatina|carboplatina]] (opcional, com base em estudos fase II).
   - [[Pembrolizumabe]] + QT ([[KEYNOTE-522]]) era padrão para estádios II-III, com manutenção adjuvante.
   - Esquema: paclitaxel + carboplatina (semanal) → [[AC (Doxorrubicina + Ciclofosfamida)|AC]] (3/3 semanas) + pembrolizumabe.
-- **HER2+**:
+- **[[HER2]]+**:
   - Padrão: **[[TCH - TCHP|TCHP]]** (docetaxel, carboplatina, [[Trastuzumabe|trastuzumabe]], [[Pertuzumabe|pertuzumabe]]) – preferencial sem [[Antraciclinas|antraciclinas]] ([[TRAIN-2]]).
   - Opção com antraciclina: ACTHP.
   - Manutenção: trastuzumabe (± pertuzumabe se [[Linfonodo Positivo (N+-LFN)|N+]]) até 1 ano.

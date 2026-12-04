@@ -34,7 +34,7 @@ A revisão de Reinert et al. (2018) destaca a NET com monitoramento de resposta 
 
 A revisão de Ma et al. (2015) examina as explicações genômicas e de biologia celular para a persistência e progressão do câncer de mama RE+ sob tratamento com inibidores da aromatase (IA).
 
-- Embora os IA suprimam a função do RE e reduzam o risco de recorrência, a **resistência terapêutica é comum e essencialmente inevitável** na doença avançada.
+- Embora os IA suprimam a função do RE e reduzam o risco de recorrência, a **[[Resistência a Droga|resistência terapêutica]] é comum e essencialmente inevitável** na doença avançada.
 - A resistência é **heterogênea**, o que torna essencial a estratificação e elegibilidade baseadas em [[biomarcadores/index|biomarcadores]] e mutações somáticas para a melhora dos desfechos.
 - Reforça o papel central da sinalização do RE mesmo após progressão na [[doenca-metastatica/index|doença metastática]], em que a resistência aos IA é praticamente inevitável, apoiando a pesquisa de novas estratégias e de estratificação molecular dos pacientes.
 

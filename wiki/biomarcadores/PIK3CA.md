@@ -10,7 +10,7 @@ status: "draft"
 
 # PIK3CA
 
-O gene **PIK3CA** é responsável por codificar uma proteína crucial na via de sinalização PI3K/AKT/mTOR, que regula a sobrevivência, a proliferação e o metabolismo celular. No [[Câncer de Mama (Visão Geral)|câncer de mama]], especialmente no subtipo com receptor hormonal positivo (HR+) e [[HER2|HER2 negativo]], mutações neste gene são extremamente comuns (presentes em cerca de 40% dos casos). Essas mutações ativadoras causam uma hiperestimulação contínua dessa via, promovendo o crescimento tumoral e contribuindo diretamente para o desenvolvimento de resistência à [[tratamento/terapia-endocrina/index|terapia endócrina]] padrão.
+O gene **PIK3CA** é responsável por codificar uma proteína crucial na via de sinalização [[Transdução de Sinal|PI3K]]/AKT/mTOR, que regula a sobrevivência, a proliferação e o metabolismo celular. No [[Câncer de Mama (Visão Geral)|câncer de mama]], especialmente no subtipo com receptor hormonal positivo (HR+) e [[HER2]] negativo, mutações neste gene são extremamente comuns (presentes em cerca de 40% dos casos). Essas mutações ativadoras causam uma hiperestimulação contínua dessa via, promovendo o crescimento tumoral e contribuindo diretamente para o desenvolvimento de resistência à [[tratamento/terapia-endocrina/index|terapia endócrina]] padrão.
 
 ---
 
@@ -18,7 +18,7 @@ O gene **PIK3CA** é responsável por codificar uma proteína crucial na via de 
 
 A pesquisa por mutações no gene *PIK3CA* é fundamental para o planejamento terapêutico de pacientes cujo tumor progrediu após os tratamentos iniciais. A detecção pode ser realizada pelas seguintes metodologias:
 
-* **[[Biópsia Líquida (ctDNA)|Biópsia Líquida]] (Pesquisa em ctDNA):** A análise do DNA tumoral circulante no sangue é uma alternativa validada, rápida e menos invasiva para detectar a mutação em tempo real no cenário metastático.
+* **[[Biópsia Líquida (ctDNA)|Biópsia Líquida]] (Pesquisa em ctDNA):** A análise do DNA tumoral circulante no sangue é uma alternativa validada, rápida e menos invasiva para detectar a [[Mutação|mutação]] em tempo real no cenário metastático.
 * **Sequenciamento de Nova Geração (NGS) ou PCR:** Pode ser realizado diretamente no tecido tumoral, seja a partir do material arquivado da biópsia do tumor primário ou de uma nova biópsia da lesão metastática.
 
 ---

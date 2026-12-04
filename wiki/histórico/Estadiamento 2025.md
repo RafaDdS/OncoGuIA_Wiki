@@ -24,7 +24,7 @@ Esta página descreve o panorama do [[estadiamento/index|estadiamento]] e [[diag
   - RM de mamas como opção em situações especiais.
   - PET/CT indicado quando métodos convencionais inconclusivos.
 - **[[biomarcadores/index|Biomarcadores]]**:
-  - [[Imuno-histoquímica (IHQ)|IHQ]] para [[Receptores Hormonais (RE-RP-RH)|RE]], RP, HER2, [[Ki67]] (padrão).
+  - [[Imuno-histoquímica (IHQ)|IHQ]] para [[Receptores Hormonais (RE-RP-RH)|RE]], RP, [[HER2]], [[Ki67]] (padrão).
   - [[PD-L1]] e TILs não eram formalmente recomendados na doença inicial.
 - **Estadiamento sistêmico**:
   - Não indicado rotineiramente para [[Estádios (0–IV)|estádios]] iniciais; indicado para localmente avançados ou com sintomas.
@@ -49,9 +49,9 @@ Esta página descreve o panorama do [[estadiamento/index|estadiamento]] e [[diag
 
 ### 3. Biomarcadores
 
-- **TILs ([[Linfócitos Infiltrantes Tumorais (TILs)|linfócitos infiltrantes tumorais]])**: Passam a ser recomendados com NE ALTO/FR FORTE para subtipos [[TNBC (Triplo-Negativo)|TNBC]] e [[HER2|HER2+]], como informação prognóstica e preditiva.
+- **TILs ([[Linfócitos Infiltrantes Tumorais (TILs)|linfócitos infiltrantes tumorais]])**: Passam a ser recomendados com NE ALTO/FR FORTE para subtipos [[TNBC (Triplo-Negativo)|TNBC]] e [[Subtipo HER2-positivo|HER2+]], como informação prognóstica e preditiva.
 - **PD-L1**: **Não indicado na doença inicial** (NE ALTO/FR FORTE), pois não influencia decisões terapêuticas nesse contexto.
-- **HER2-ultralow**: Definido como IHQ 0 com coloração de membrana – relevante para elegibilidade a [[T-DXd (Trastuzumabe Deruxtecana)|T-DXd]] em estudos ([[DESTINY-Breast06]]), embora ainda não seja incorporado como biomarcador de rotina. *Nota: esta definição não consta nesta diretriz de estadiamento; é detalhada na diretriz de [[doenca-metastatica/index|doença metastática]].*
+- **[[HER2-low e HER2-ultralow|HER2-ultralow]]**: Definido como IHQ 0 com coloração de membrana – relevante para elegibilidade a [[T-DXd (Trastuzumabe Deruxtecana)|T-DXd]] em estudos ([[DESTINY-Breast06]]), embora ainda não seja incorporado como biomarcador de rotina. *Nota: esta definição não consta nesta diretriz de estadiamento; é detalhada na diretriz de [[doenca-metastatica/index|doença metastática]].*
 
 ### 4. Intervalos assistenciais (nova seção)
 - **2025**: Não havia.

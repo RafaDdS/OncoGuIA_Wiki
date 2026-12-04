@@ -24,8 +24,8 @@ O **câncer de mama** é a neoplasia maligna mais incidente em mulheres no mundo
 ## Heterogeneidade e Subtipos
 
 O câncer de mama é classificado em **subtipos intrínsecos** com base no perfil de expressão gênica (St. Gallen, 2013):
-- **[[Subtipo Luminal (RH+-HER2-)|Luminal]] A (RH+/HER2−, [[Ki67]] < 20%)**: melhor prognóstico, maior sensibilidade a hormonioterapia
-- **Luminal B (RH+/HER2−, Ki67 ≥ 20% ou RH+/[[HER2|HER2+]])**: prognóstico intermediário; maior risco de recidiva
+- **[[Subtipo Luminal (RH+-HER2-)|Luminal]] A (RH+/[[HER2]]−, [[Ki67]] < 20%)**: melhor prognóstico, maior sensibilidade a hormonioterapia
+- **Luminal B (RH+/HER2−, Ki67 ≥ 20% ou RH+/[[Subtipo HER2-positivo|HER2+]])**: prognóstico intermediário; maior risco de recidiva
 - **HER2-enriquecido (RH−/HER2+)**: agressivo, mas altamente responsivo a terapia anti-HER2
 - **[[TNBC (Triplo-Negativo)|Triplo-negativo]] (RH−/HER2−)**: pior prognóstico, maior taxa de recidiva precoce, opções limitadas a [[tratamento/quimioterapia/index|quimioterapia]]
 

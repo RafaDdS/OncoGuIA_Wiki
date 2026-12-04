@@ -14,7 +14,7 @@ status: "draft"
 
 # PD-L1
 
-A **PD-L1** (Ligante de Morte Celular Programada 1) é uma proteína transmembrana expressa na superfície celular, tanto em células tumorais quanto em células do sistema imune. Ela atua como um "freio" do sistema imunológico: ao se ligar ao receptor PD-1 nos linfócitos T, a PD-L1 inativa essas células de defesa, permitindo que o tumor escape do ataque imune. No [[Câncer de Mama (Visão Geral)|câncer de mama]], especialmente no subtipo [[TNBC (Triplo-Negativo)|triplo-negativo]], a expressão de PD-L1 é um biomarcador preditivo essencial para guiar o uso de imunoterapias, que bloqueiam essa interação e reativam a resposta imunológica contra o câncer.
+A **PD-L1** (Ligante de [[Apoptose|Morte Celular Programada]] 1) é uma proteína transmembrana expressa na superfície celular, tanto em células tumorais quanto em células do sistema imune. Ela atua como um "freio" do [[Sistema Imunológico|sistema imunológico]]: ao se ligar ao receptor PD-1 nos linfócitos T, a PD-L1 inativa essas células de defesa, permitindo que o tumor escape do ataque imune. No [[Câncer de Mama (Visão Geral)|câncer de mama]], especialmente no subtipo [[TNBC (Triplo-Negativo)|triplo-negativo]], a expressão de PD-L1 é um biomarcador preditivo essencial para guiar o uso de imunoterapias, que bloqueiam essa interação e reativam a resposta imunológica contra o câncer.
 
 ---
 

@@ -22,4 +22,4 @@ Demonstrou melhora na [[Sobrevida Livre de Progressão (SLP)|SLP]] com a troca p
 
 ## Referências
 
-1. Kalinsky K; Accordino MK; Chiuzan C; et al. Randomized Phase II Trial of Endocrine Therapy With or Without Ribociclib After Progression on Cyclin-Dependent Kinase 4/6 Inhibition in Hormone Receptor-Positive, [[HER2]]-Negative Metastatic Breast Cancer (MAINTAIN). J Clin Oncol. 2023;41(24):4004-13. DOI: [10.1200/JCO.22.02392](https://doi.org/10.1200/JCO.22.02392)
+1. Kalinsky K; Accordino MK; Chiuzan C; et al. Randomized Phase II Trial of Endocrine Therapy With or Without Ribociclib After Progression on [[Ciclo Celular|Cyclin]]-Dependent Kinase 4/6 Inhibition in Hormone Receptor-Positive, [[HER2]]-Negative Metastatic Breast Cancer (MAINTAIN). J Clin Oncol. 2023;41(24):4004-13. DOI: [10.1200/JCO.22.02392](https://doi.org/10.1200/JCO.22.02392)

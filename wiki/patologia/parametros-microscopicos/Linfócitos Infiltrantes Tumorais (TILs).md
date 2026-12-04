@@ -13,7 +13,7 @@ status: "draft"
 
 # Linfócitos Infiltrantes Tumorais (TILs)
 
-Os **linfócitos infiltrantes tumorais (TILs)** são células mononucleares do sistema imune (predominantemente linfócitos T CD8+ citotóxicos e CD4+ helper) que infiltram o **estroma tumoral** e a interface tumor–estroma. Representam um biomarcador prognóstico e preditivo validado no [[Câncer de Mama (Visão Geral)|câncer de mama]], especialmente nos subtipos **[[TNBC (Triplo-Negativo)|triplo-negativo (TNBC)]]** e **[[HER2|HER2-positivo]]**.
+Os **linfócitos infiltrantes tumorais (TILs)** são células mononucleares do sistema imune (predominantemente linfócitos T CD8+ citotóxicos e CD4+ helper) que infiltram o **estroma tumoral** e a interface tumor–estroma. Representam um biomarcador prognóstico e preditivo validado no [[Câncer de Mama (Visão Geral)|câncer de mama]], especialmente nos subtipos **[[TNBC (Triplo-Negativo)|triplo-negativo (TNBC)]]** e **[[Subtipo HER2-positivo|HER2-positivo]]**.
 
 ## Avaliação e Padronização
 
@@ -26,7 +26,7 @@ Os TILs são avaliados em cortes corados por HE (hematoxilina-eosina) na área e
 ## Significado Prognóstico
 
 - **TNBC**: TILs altos no tumor primário associam-se a **maior taxa de [[Resposta Patológica Completa (RPC)|resposta patológica completa (RPC)]]** após neoadjuvância e **melhor [[Sobrevida Global (SG)|sobrevida global]]** (denkert et al., JAMA Oncol 2018; Loi et al., JCO 2019). Cada incremento de 10% nos TILs estromais reduz o risco de recidiva em ~15–20% no TNBC
-- **HER2+**: TILs elevados correlacionam-se com melhor prognóstico e maior resposta à terapia anti-HER2 + [[tratamento/quimioterapia/index|quimioterapia]] (Loi et al., JCO 2014)
+- **[[HER2]]+**: TILs elevados correlacionam-se com melhor prognóstico e maior resposta à terapia anti-HER2 + [[tratamento/quimioterapia/index|quimioterapia]] (Loi et al., JCO 2014)
 - **[[Receptores Hormonais (RE-RP-RH)|RH]]+/HER2−**: o valor prognóstico dos TILs é mais limitado, com associação mais fraca com desfechos; níveis elevados são raros nesta categoria
 
 ## Significado Preditivo

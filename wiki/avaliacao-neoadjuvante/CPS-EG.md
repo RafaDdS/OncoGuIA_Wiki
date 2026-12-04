@@ -14,7 +14,7 @@ O escore CPS-EG é um sistema prognóstico utilizado para estimar o risco de rec
 
 ## Aplicações Clínicas e Tratamento
 
-Na prática clínica, o CPS-EG auxilia diretamente a personalização do [[Tratamento Adjuvante (Conceito)|tratamento adjuvante]]. Um escore CPS-EG ≥ 3 indica alto risco de recorrência e é utilizado como ponto de corte para definir a elegibilidade do uso de terapia-alvo adjuvante. Pacientes com doença residual, escore elevado e que apresentam mutação germinativa no gene BRCA possuem indicação para o tratamento com o inibidor de PARP [[Olaparibe|olaparibe]].
+Na prática clínica, o CPS-EG auxilia diretamente a personalização do [[Tratamento Adjuvante (Conceito)|tratamento adjuvante]]. Um escore CPS-EG ≥ 3 indica alto risco de recorrência e é utilizado como ponto de corte para definir a elegibilidade do uso de terapia-alvo adjuvante. Pacientes com doença residual, escore elevado e que apresentam [[Mutação|mutação]] germinativa no gene BRCA possuem indicação para o tratamento com o inibidor de PARP [[Olaparibe|olaparibe]].
 
 ## Estudos-Chave
 

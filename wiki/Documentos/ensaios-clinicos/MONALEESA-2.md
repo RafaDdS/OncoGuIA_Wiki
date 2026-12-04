@@ -27,7 +27,7 @@ Avaliar a eficácia e segurança do inibidor de CDK4/6 ribociclibe em combinaç�
 ### Atualização de eficácia e segurança (2018)
 - **SLP:** 25,3 meses (IC 95% 23,0–30,3) com ribociclibe-letrozol versus 16,0 meses (IC 95% 13,4–18,2) com placebo-letrozol após [[Seguimento Pós-Tratamento|seguimento]] mediano de 26,4 meses (HR 0,568; IC 95% 0,457–0,704; P = 9,63 × 10⁻⁸).
 - **ORR:** 42,5% versus 28,7% (54,5% versus 38,8% entre pacientes com doença mensurável).
-- Análises exploratórias de [[biomarcadores/index|biomarcadores]]: benefício mantido independentemente do status de mutação de [[PIK3CA]] ou TP53, expressão proteica de Rb total, [[Ki67]] ou p16, e níveis de mRNA de CDKN2A, CCND1 ou [[ESR1]]; benefício mais pronunciado em genes de receptor tirosinaquinase do tipo selvagem.
+- Análises exploratórias de [[biomarcadores/index|biomarcadores]]: benefício mantido independentemente do status de [[Mutação|mutação]] de [[PIK3CA]] ou TP53, expressão proteica de Rb total, [[Ki67]] ou p16, e níveis de mRNA de CDKN2A, CCND1 ou [[ESR1]]; benefício mais pronunciado em genes de receptor tirosinaquinase do tipo selvagem.
 - SG ainda imatura (HR 0,746; IC 95% 0,517–1,078).
 
 ### Resultados definitivos de SG (2022)

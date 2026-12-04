@@ -14,7 +14,7 @@ As **antraciclinas** são antibióticos antineoplásicos derivados do *Streptomy
 
 ## Mecanismo de Ação
 
-O principal mecanismo antitumoral é a **inibição da topoisomerase IIα**, enzima responsável por aliviar o superenrolamento do DNA durante a replicação. Ao estabilizar o complexo topoisomerase II-DNA, as antraciclinas induzem quebras de dupla fita, levando à **parada do ciclo celular** e **apoptose**. Outros mecanismos incluem: intercalação no DNA, formação de **espécies reativas de oxigênio (ROS)** e perturbação do metabolismo do ferro.
+O principal mecanismo antitumoral é a **inibição da topoisomerase IIα**, enzima responsável por aliviar o superenrolamento do DNA durante a replicação. Ao estabilizar o complexo topoisomerase II-DNA, as antraciclinas induzem quebras de dupla fita, levando à **parada do [[Ciclo Celular|ciclo celular]]** e **[[Apoptose|apoptose]]**. Outros mecanismos incluem: intercalação no DNA, formação de **espécies reativas de oxigênio (ROS)** e perturbação do metabolismo do ferro.
 
 ## Cardiotoxicidade
 

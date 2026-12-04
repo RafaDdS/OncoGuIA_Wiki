@@ -14,11 +14,11 @@ status: "draft"
 
 # Everolimo (Inibidor de mTOR)
 
-O **everolimo** (Afinitor) é um inibidor oral do **alvo mecanístico da rapamicina (mTOR)**, especificamente do complexo mTORC1. Sua atuação na via PI3K/AKT/mTOR — a montante do mTOR, na AKT — faz dele uma opção para pacientes [[Receptores Hormonais (RE-RP-RH)|RH]]+/[[HER2]]− com resistência adquirida a [[Inibidores de Aromatase|inibidores de aromatase]], independentemente do status mutacional de [[PIK3CA]].
+O **everolimo** (Afinitor) é um inibidor oral do **alvo mecanístico da rapamicina (mTOR)**, especificamente do complexo mTORC1. Sua atuação na via [[Transdução de Sinal|PI3K]]/AKT/mTOR — a montante do mTOR, na AKT — faz dele uma opção para pacientes [[Receptores Hormonais (RE-RP-RH)|RH]]+/[[HER2]]− com resistência adquirida a [[Inibidores de Aromatase|inibidores de aromatase]], independentemente do status mutacional de [[PIK3CA]].
 
 ## Mecanismo de Ação
 
-O everolimo forma um complexo com a proteína FKBP-12 que se liga e inibe mTORC1, reduzindo a fosforilação de seus substratos (S6K1, 4E-BP1) e suprimindo a tradução proteica, proliferação e angiogênese. Diferentemente dos [[Inibidores de PI3K – Classe|inibidores de PI3K]] e AKT, o everolimo não requer a presença de mutação genômica específica para ser eficaz, sendo uma opção independente do perfil mutacional.
+O everolimo forma um complexo com a proteína FKBP-12 que se liga e inibe mTORC1, reduzindo a fosforilação de seus substratos (S6K1, 4E-BP1) e suprimindo a tradução proteica, proliferação e [[Angiogênese|angiogênese]]. Diferentemente dos [[Inibidores de PI3K – Classe|inibidores de PI3K]] e AKT, o everolimo não requer a presença de [[Mutação|mutação]] genômica específica para ser eficaz, sendo uma opção independente do perfil mutacional.
 
 ## Evidências
 

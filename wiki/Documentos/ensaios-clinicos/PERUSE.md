@@ -15,7 +15,7 @@ Bachelot T, Ciruelos E, Schneeweiss A, Puglisi F, Peretz-Yablonski T, Bondarenko
 2019
 
 ## Delineamento (Métodos):
-Estudo de fase IIIb, multicêntrico, de braço único (não randomizado), de mundo real (NCT01572038). Incluiu **1.436 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] avançado [[HER2|HER2-positivo]] (recorrente localmente ou metastático) sem terapia sistêmica prévia para doença avançada (exceto endócrina), tratadas com [[Pertuzumabe|pertuzumabe]] (840 mg → 420 mg) + [[Trastuzumabe|trastuzumabe]] (8 mg/kg → 6 mg/kg) a cada 3 semanas + taxano escolhido pelo investigador (docetaxel n=775; paclitaxel n=589; nab-paclitaxel n=65; 7 descontinuaram antes de iniciar o taxano). Endpoint primário: segurança; endpoints secundários: taxa de resposta global (ORR) e [[Sobrevida Livre de Progressão (SLP)|sobrevida livre de progressão (SLP)]].
+Estudo de fase IIIb, multicêntrico, de braço único (não randomizado), de mundo real (NCT01572038). Incluiu **1.436 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] avançado [[Subtipo HER2-positivo|HER2-positivo]] (recorrente localmente ou metastático) sem terapia sistêmica prévia para doença avançada (exceto endócrina), tratadas com [[Pertuzumabe|pertuzumabe]] (840 mg → 420 mg) + [[Trastuzumabe|trastuzumabe]] (8 mg/kg → 6 mg/kg) a cada 3 semanas + taxano escolhido pelo investigador (docetaxel n=775; paclitaxel n=589; nab-paclitaxel n=65; 7 descontinuaram antes de iniciar o taxano). Endpoint primário: segurança; endpoints secundários: taxa de resposta global (ORR) e [[Sobrevida Livre de Progressão (SLP)|sobrevida livre de progressão (SLP)]].
 
 ## Objetivos:
 Avaliar a segurança e a eficácia da primeira linha com pertuzumabe + trastuzumabe + taxano (docetaxel, paclitaxel ou nab-paclitaxel) em um cenário de mundo real, complementando os dados do estudo [[CLEOPATRA]].
@@ -29,7 +29,7 @@ Avaliar a segurança e a eficácia da primeira linha com pertuzumabe + trastuzum
 - Duração mediana do tratamento de 16 meses para pertuzumabe/trastuzumabe e 4 meses para o taxano; 29% das pacientes haviam recebido trastuzumabe prévio.
 
 ## Impacto Clínico:
-Confirmou em cenário de mundo real que o duplo bloqueio HER2 com pertuzumabe + trastuzumabe + taxano é seguro e eficaz na primeira linha da [[doenca-metastatica/index|doença metastática]], com resultados de SLP e ORR consistentes com o CLEOPATRA. O paclitaxel mostrou-se alternativa válida ao docetaxel, com perfil de toxicidade previsível e distinto (mais neuropatia, menos neutropenia febril e mucosite).
+Confirmou em cenário de mundo real que o duplo bloqueio [[HER2]] com pertuzumabe + trastuzumabe + taxano é seguro e eficaz na primeira linha da [[doenca-metastatica/index|doença metastática]], com resultados de SLP e ORR consistentes com o CLEOPATRA. O paclitaxel mostrou-se alternativa válida ao docetaxel, com perfil de toxicidade previsível e distinto (mais neuropatia, menos neutropenia febril e mucosite).
 
 ## Referências
 

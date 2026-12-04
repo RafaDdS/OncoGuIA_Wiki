@@ -31,7 +31,7 @@ Páginas da categoria **Ensaios Clínicos**.
   - `postMONARCH` (Abemaciclib após progressão a CDK4/6)
   - `MAINTAIN` (Ribociclib após progressão a CDK4/6)
   - `nextMONARCH` (Abemaciclib monoterapia ou + [[Tamoxifeno|tamoxifeno]])
-  - `PATINA` (Palbociclib + anti-HER2 para HR+/[[HER2|HER2+]])
+  - `PATINA` (Palbociclib + anti-[[HER2]] para HR+/[[Subtipo HER2-positivo|HER2+]])
 
 #### 2. TERAPIA ENDÓCRINA PURA (SEM CDK4/6) – AIs, SERMs, SERDs, PI3K/AKT/mTOR
 - **Adjuvante (Pós-menopausa / Premenopausa)**

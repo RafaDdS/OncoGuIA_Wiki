@@ -11,15 +11,15 @@ status: "draft"
 
 # Pertuzumabe
 
-O **pertuzumabe** é um anticorpo monoclonal humanizado que se liga ao **domínio II** (subdomínio de dimerização) do receptor HER2, impedindo a dimerização do HER2 com outros receptores da família HER (especialmente HER3). Seu efeito é sinérgico ao [[Trastuzumabe|trastuzumabe]], formando o chamado **duplo bloqueio anti-HER2**.
+O **pertuzumabe** é um anticorpo monoclonal humanizado que se liga ao **domínio II** (subdomínio de dimerização) do receptor [[HER2]], impedindo a dimerização do HER2 com outros receptores da família HER (especialmente HER3). Seu efeito é sinérgico ao [[Trastuzumabe|trastuzumabe]], formando o chamado **duplo bloqueio anti-HER2**.
 
 ## Mecanismo de Ação
 
-Ao ligar-se ao domínio II, o pertuzumabe bloqueia a dimerização HER2/HER3, a principal fonte de sinalização downstream via PI3K/AKT. A combinação com trastuzumabe (que se liga ao domínio IV) resulta em bloqueio mais completo e complementar da cascata de sinalização, com maior internalização do receptor e ADCC.
+Ao ligar-se ao domínio II, o pertuzumabe bloqueia a dimerização HER2/HER3, a principal fonte de sinalização downstream via [[Transdução de Sinal|PI3K]]/AKT. A combinação com trastuzumabe (que se liga ao domínio IV) resulta em bloqueio mais completo e complementar da cascata de sinalização, com maior internalização do receptor e ADCC.
 
 ## Indicações
 
-**Neoadjuvante**: o pertuzumabe é recomendado em combinação com trastuzumabe e [[tratamento/quimioterapia/index|quimioterapia]] para tumores [[HER2|HER2+]] estádio II–III, aumentando as taxas de [[Resposta Patológica Completa (RPC)|RPC]] em ~17 pontos percentuais (estudo [[NeoSphere|NEOSPHERE]], RPC 45,8% vs 29% com H + QT). A RPC com HP + QT é de aproximadamente 45–60%.
+**Neoadjuvante**: o pertuzumabe é recomendado em combinação com trastuzumabe e [[tratamento/quimioterapia/index|quimioterapia]] para tumores [[Subtipo HER2-positivo|HER2+]] estádio II–III, aumentando as taxas de [[Resposta Patológica Completa (RPC)|RPC]] em ~17 pontos percentuais (estudo [[NeoSphere|NEOSPHERE]], RPC 45,8% vs 29% com H + QT). A RPC com HP + QT é de aproximadamente 45–60%.
 
 **Adjuvante**: indicado para pacientes com **linfonodos positivos**, baseado no estudo [[APHINITY]] (HR 0,77 para SLD em [[Linfonodo Positivo (N+-LFN)|N+]] com [[Seguimento Pós-Tratamento|seguimento]] de 8,4 anos). Para pacientes N0, o benefício é marginal (HR 0,96) e o pertuzumabe não é rotineiramente recomendado neste subgrupo ([[Sociedade Brasileira de Oncologia Clínica (SBOC)|SBOC]] 2026, NE ALTO/FR FORTE).
 

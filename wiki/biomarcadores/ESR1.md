@@ -10,7 +10,7 @@ status: "draft"
 
 # ESR1
 
-O gene **ESR1** codifica o receptor de estrogênio alfa. Mutações neste gene representam um dos principais mecanismos de resistência adquirida à [[tratamento/terapia-endocrina/index|terapia endócrina]], em especial ao uso de [[Inibidores de Aromatase|inibidores de aromatase]]. No [[Câncer de Mama (Visão Geral)|câncer de mama]], a presença dessa mutação faz com que o receptor permaneça ativado de forma contínua, independentemente da presença do hormônio estrogênio no corpo. Isso permite que o tumor continue crescendo e exige adaptações direcionadas e estratégicas no tratamento.
+O gene **ESR1** codifica o receptor de estrogênio alfa. Mutações neste gene representam um dos principais mecanismos de resistência adquirida à [[tratamento/terapia-endocrina/index|terapia endócrina]], em especial ao uso de [[Inibidores de Aromatase|inibidores de aromatase]]. No [[Câncer de Mama (Visão Geral)|câncer de mama]], a presença dessa [[Mutação|mutação]] faz com que o receptor permaneça ativado de forma contínua, independentemente da presença do hormônio estrogênio no corpo. Isso permite que o tumor continue crescendo e exige adaptações direcionadas e estratégicas no tratamento.
 
 ---
 
@@ -29,7 +29,7 @@ O conhecimento do status mutacional do *ESR1* assumiu um papel preditivo fundame
 
 ### Cenário Metastático
 
-A utilidade clínica deste biomarcador aplica-se majoritariamente ao câncer de mama avançado ou metastático classificado como Receptor Hormonal positivo (HR+) e [[HER2|HER2 negativo]].
+A utilidade clínica deste biomarcador aplica-se majoritariamente ao câncer de mama avançado ou metastático classificado como Receptor Hormonal positivo (HR+) e [[HER2]] negativo.
 
 * **Degradadores Seletivos do Receptor de Estrogênio (SERDs):** Pacientes com a mutação no *ESR1* têm indicação clara para o uso de medicamentos da classe dos SERDs. O **Elacestranto**, um SERD oral, demonstrou eficácia superior nesses casos específicos e é uma das principais [[tratamento/terapias-alvo/index|terapias-alvo]] da classe, embora ainda sem aprovação regulatória no Brasil.
 * **[[Fulvestranto]]:** Outro SERD (injetável) frequentemente utilizado neste cenário. Por atuar ligando-se ao receptor e promovendo sua degradação, o fulvestranto consegue contornar a resistência, diferentemente dos inibidores de aromatase, que apenas bloqueiam a produção de estrogênio.

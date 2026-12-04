@@ -1,0 +1,384 @@
+<!-- AKT1 - PTEN.md -->
+
+# AKT1 / PTEN
+O gene **AKT1** e o gene supressor de tumor **PTEN** são componentes cruciais da via de sinalização intracelular PI3K/AKT/mTOR, que regula o crescimento, a proliferação e a sobrevivência celular. No câncer de mama, alterações nesses biomarcadores — como mutações ativadoras no *AKT1* ou a perda de função e mutações no *PTEN* — levam a uma hiperativação prolongada dessa via, o que promove o crescimento tumoral e frequentemente contribui para a resistência a terapias endócrinas.
+
+## Diagnóstico e Avaliação
+
+A detecção de alterações na via AKT/PTEN é realizada a partir de amostras de tecido tumoral (biópsia sólida) ou, em alguns casos, por biópsia líquida:
+
+* **Sequenciamento de Nova Geração (NGS):** É o método de escolha para identificar mutações patogênicas específicas no gene *AKT1* (como a mutação E17K) e alterações no gene *PTEN*.
+* **Imuno-histoquímica (IHQ):** Pode ser utilizada complementarmente para avaliar a perda da expressão da proteína PTEN no tecido tumoral, um indicativo de que a função de supressão tumoral do gene foi comprometida.
+
+## Abordagem Clínica e Tratamento
+
+O conhecimento do status de alterações em AKT1 e PTEN assumiu recentemente um papel central na personalização do tratamento, especialmente nas fases avançadas da doença.
+
+### Cenário Metastático
+
+Para pacientes com câncer de mama avançado ou metastático classificado como Receptor Hormonal positivo (HR+) e HER2 negativo, a presença de alterações nesses genes abre novas portas terapêuticas:
+
+* **Terapia-Alvo Direcionada (Capivasertibe):** Pacientes cujos tumores apresentam mutações em *AKT1*, alterações em *PTEN* (ou mutações no gene *PIK3CA*) são elegíveis para o tratamento com **capivasertibe** (um inibidor inibidor específico da via AKT) combinado ao fulvestranto. Essa combinação demonstrou eficácia clínica significativa em ensaios recentes para contornar a resistência à hormonioterapia padrão.
+* **Estratégia de Tratamento:** Como a hiperativação dessa via está ligada a uma pior resposta à terapia endócrina isolada, identificar precocemente alterações em *AKT1/PTEN* permite que o oncologista sequencie o tratamento de forma mais eficaz, bloqueando diretamente a via de escape do tumor.
+
+<!-- BRCA1 - BRCA2.md -->
+
+# BRCA1 / BRCA2
+Os genes **BRCA1** e **BRCA2** (Breast Cancer 1 e 2) são importantes genes supressores de tumor que desempenham um papel vital na via de reparo do DNA por recombinação homóloga. Mutações patogênicas nesses genes prejudicam a capacidade da célula de corrigir erros no DNA, levando à instabilidade genômica e aumentando significativamente o risco de desenvolvimento de câncer, especialmente o de mama e o de ovário. A identificação do status mutacional do BRCA tornou-se essencial não apenas para o aconselhamento genético e rastreamento familiar, mas também como um biomarcador preditivo indispensável para o uso de terapias-alvo específicas na oncologia de precisão.
+
+## Diagnóstico e Avaliação
+
+A avaliação do status do BRCA é fortemente recomendada para pacientes com fatores de risco clínicos, histórico familiar marcante ou subtipos específicos de câncer de mama (como o triplo-negativo). O diagnóstico é feito principalmente por sequenciamento genético:
+
+* **Testagem Germinativa (gBRCA):** Realizada por meio de amostras de sangue ou saliva, identifica mutações hereditárias (presentes em todas as células do corpo). É a testagem padrão para determinar a elegibilidade para a maioria das terapias direcionadas aprovadas atualmente.
+* **Testagem Somática (sBRCA):** Realizada a partir do sequenciamento do tecido tumoral (biópsia), identifica mutações adquiridas que estão restritas ao tumor.
+
+## Abordagem Clínica e Tratamento
+
+A presença de mutações patogênicas nos genes BRCA1/BRCA2 direciona estratégias de tratamento altamente personalizadas, explorando a deficiência inerente do tumor em reparar seu próprio DNA.
+
+### Cenário Neoadjuvante
+
+No tratamento antes da cirurgia, tumores com mutação em BRCA (especialmente no câncer de mama triplo-negativo) apresentam uma sensibilidade notável a agentes quimioterápicos que induzem danos diretos ao DNA.
+
+* **Sais de Platina:** A inclusão de agentes como a **Carboplatina** no esquema neoadjuvante é frequentemente utilizada. Como as células com mutação no BRCA não conseguem reparar as quebras de fita dupla causadas pela platina de forma eficiente, a taxa de resposta patológica completa (pCR) tende a ser significativamente maior.
+
+### Cenário Adjuvante
+
+No pós-operatório, o objetivo é consolidar o tratamento e reduzir drasticamente o risco de o câncer retornar em pacientes consideradas de alto risco.
+
+* **Inibidores de PARP:** Para pacientes com câncer de mama inicial HER2-negativo, com alto risco de recorrência clínico-patológica e que apresentam mutação germinativa no BRCA, o uso do inibidor de PARP **Olaparibe** como terapia adjuvante é indicado. Este tratamento demonstrou melhorias expressivas na sobrevida livre de doença invasiva e na sobrevida global (baseado no estudo *OlympiA*).
+
+### Cenário Metastático
+
+Na doença avançada ou metastática, as terapias-alvo exploram o conceito de "letalidade sintética", atacando diretamente o ponto fraco das células tumorais mutadas.
+
+* **Inibidores de PARP:** Pacientes com câncer de mama metastático HER2-negativo e mutação germinativa no BRCA (gBRCAm) têm forte indicação para o tratamento com inibidores de PARP, como o **Olaparibe** ou o **Talazoparibe**. Essas medicações bloqueiam uma via alternativa de reparo de DNA (a enzima PARP), causando o colapso e a morte seletiva das células tumorais que já possuem a via do BRCA defeituosa.
+
+<!-- CEA e CA 15-3.md -->
+
+# CEA e CA 15-3
+O **Antígeno Carcinoembrionário (CEA)** e o **Antígeno Câncer 15-3 (CA 15-3)** são marcadores tumorais circulantes detectados no sangue. No contexto do câncer de mama, essas glicoproteínas não são utilizadas para o rastreamento, diagnóstico precoce ou decisões de terapias-alvo, mas possuem utilidade específica na avaliação da carga tumoral e no monitoramento da evolução clínica, ajudando a observar a resposta da doença aos tratamentos instituídos.
+
+## Diagnóstico e Avaliação
+
+A mensuração desses marcadores é realizada por meio de exames de sangue (análise laboratorial do soro). A interpretação de seus níveis exige cuidado clínico, pois:
+
+* **Baixa Especificidade:** Níveis elevados de CEA ou CA 15-3 não são exclusivos do câncer de mama e podem ser encontrados em outros tipos de câncer (como tumores gastrointestinais, no caso do CEA) e em diversas condições benignas (como inflamações e doenças hepáticas).
+* **Avaliação Conjunta:** Devido à variabilidade e à possibilidade de falsos positivos ou negativos, os resultados dos marcadores tumorais não devem ser interpretados isoladamente. Eles devem sempre ser correlacionados com o histórico da paciente, o exame físico e os exames de imagem.
+
+## Abordagem Clínica e Monitoramento
+
+Ao contrário de biomarcadores moleculares que definem tratamentos específicos, o CEA e o CA 15-3 são ferramentas de acompanhamento.
+
+### Cenários Iniciais (Estadiamento e Doença Localizada)
+
+Nas fases iniciais do câncer de mama, a solicitação rotineira desses marcadores não é recomendada pelas principais diretrizes clínicas para o estadiamento inicial ou para o seguimento (follow-up) de pacientes após o tratamento com intenção curativa. Nesses contextos, os marcadores apresentam baixa sensibilidade para detectar recidivas precoces de forma confiável, não impactando a sobrevida global.
+
+### Cenário Metastático
+
+A principal indicação e utilidade clínica do CEA e do CA 15-3 concentra-se na doença avançada ou metastática.
+
+* **Avaliação de Resposta Terapêutica:** Eles são frequentemente medidos antes do início de uma nova linha de tratamento sistêmico (quimioterapia, hormonioterapia ou terapia-alvo) para estabelecer um valor basal. Ao longo do tratamento, reduções consistentes nos níveis geralmente indicam resposta positiva à terapia, enquanto aumentos contínuos podem sinalizar resistência ou progressão da doença.
+* **Complemento aos Exames de Imagem:** O acompanhamento desses marcadores é particularmente útil como um dado complementar aos exames de imagem, especialmente quando a paciente apresenta metástases exclusivamente ósseas, um cenário em que a resposta radiológica pode ser de difícil mensuração em estágios iniciais de tratamento.
+
+<!-- ESR1.md -->
+
+# ESR1
+O gene **ESR1** codifica o receptor de estrogênio alfa. Mutações neste gene representam um dos principais mecanismos de resistência adquirida à terapia endócrina, em especial ao uso de inibidores de aromatase. No câncer de mama, a presença dessa mutação faz com que o receptor permaneça ativado de forma contínua, independentemente da presença do hormônio estrogênio no corpo. Isso permite que o tumor continue crescendo e exige adaptações direcionadas e estratégicas no tratamento.
+
+## Diagnóstico e Avaliação
+
+A pesquisa de mutações no gene *ESR1* não é feita no momento do diagnóstico inicial, mas sim após a progressão da doença durante ou após a terapia endócrina prévia. A avaliação é realizada principalmente por:
+
+* **Biópsia Líquida (Pesquisa em ctDNA):** É o método preferencial e menos invasivo. A análise do DNA tumoral circulante no sangue consegue captar de forma eficiente as mutações adquiridas pelo tumor ao longo do tratamento.
+* **Sequenciamento de Nova Geração (NGS):** Utilizado para confirmar e identificar as alterações moleculares específicas no gene, podendo ser realizado no sangue (ctDNA) ou a partir de amostras de tecido tumoral.
+
+## Abordagem Clínica e Tratamento
+
+O conhecimento do status mutacional do *ESR1* assumiu um papel preditivo fundamental, guiando as decisões terapêuticas para contornar a resistência aos medicamentos.
+
+### Cenário Metastático
+
+A utilidade clínica deste biomarcador aplica-se majoritariamente ao câncer de mama avançado ou metastático classificado como Receptor Hormonal positivo (HR+) e HER2 negativo.
+
+* **Degradadores Seletivos do Receptor de Estrogênio (SERDs):** Pacientes com a mutação no *ESR1* têm indicação clara para o uso de medicamentos da classe dos SERDs. O **Elacestranto**, um SERD oral, demonstrou eficácia superior nesses casos específicos e é uma das principais terapias-alvo da classe, embora ainda sem aprovação regulatória no Brasil.
+* **Fulvestranto:** Outro SERD (injetável) frequentemente utilizado neste cenário. Por atuar ligando-se ao receptor e promovendo sua degradação, o fulvestranto consegue contornar a resistência, diferentemente dos inibidores de aromatase, que apenas bloqueiam a produção de estrogênio.
+* **Redirecionamento de Tratamento:** A detecção da mutação alerta a equipe oncológica de que o uso ou a manutenção de inibidores de aromatase (como letrozol, anastrozol ou exemestano) será ineficaz, evitando que a paciente seja exposta a tratamentos sem benefício clínico.
+
+<!-- Fosfatase Alcalina (FALC).md -->
+
+# Fosfatase Alcalina (FALC)
+A **Fosfatase Alcalina (FALC)** é uma enzima presente em diversos tecidos do organismo, com concentrações mais expressivas no fígado e nos ossos. No contexto do câncer de mama, ela não atua como um alvo terapêutico ou marcador molecular para tratamentos específicos, mas desempenha um papel importante como um exame laboratorial (marcador bioquímico) auxiliar na investigação sistêmica e no monitoramento de possíveis metástases.
+
+## Diagnóstico e Avaliação
+
+A medição da Fosfatase Alcalina é realizada por meio de um exame de sangue rotineiro (perfil bioquímico). A interpretação clínica de seus níveis exige atenção aos seguintes pontos:
+
+* **Indicador de Metástases:** Níveis persistentemente elevados de FALC podem ser um dos primeiros indícios bioquímicos de que o câncer de mama se disseminou para os ossos (metástases ósseas) ou para o fígado (metástases hepáticas).
+* **Baixa Especificidade:** Como essa enzima está presente em outras condições não oncológicas (como doenças hepáticas benignas, fraturas em consolidação ou deficiências de vitamina D), o seu aumento isolado não confirma a progressão oncológica.
+* **Investigação Complementar:** Resultados anormais de FALC frequentemente motivam a solicitação de exames de imagem direcionados, como a cintilografia óssea, tomografias ou ultrassonografia abdominal, para confirmar ou descartar o acometimento secundário desses órgãos.
+
+## Abordagem Clínica e Monitoramento
+
+A utilidade desta enzima varia conforme o estágio do câncer de mama, sendo uma ferramenta de suporte valiosa para a equipe oncológica.
+
+### Cenários Iniciais (Estadiamento)
+
+No momento do diagnóstico inicial de um câncer de mama, a dosagem da Fosfatase Alcalina compõe o painel de exames laboratoriais de rotina recomendados para o estadiamento sistêmico. Caso os níveis estejam alterados, o médico pode investigar mais a fundo (com o auxílio de exames de imagem) para garantir que a doença está restrita à mama e aos linfonodos regionais antes de fechar o planejamento de tratamento local (como a cirurgia).
+
+### Cenário Metastático
+
+Na doença avançada, a Fosfatase Alcalina torna-se uma ferramenta útil de monitoramento longitudinal, complementando o quadro clínico e radiológico:
+
+* **Avaliação de Resposta:** Em pacientes com metástases ósseas ou hepáticas já estabelecidas, as flutuações nos níveis de FALC ao longo do tempo podem ajudar a indicar se o tratamento sistêmico (seja quimioterapia, hormonioterapia ou terapias-alvo) está conseguindo controlar a doença.
+* **Acompanhamento Ósseo:** É frequentemente avaliada em conjunto com exames de imagem e durante a administração de medicamentos modificadores da doença óssea (como bisfosfonatos e denosumabe), auxiliando a mapear o controle das lesões no esqueleto.
+
+<!-- HER2.md -->
+
+# HER2
+O **HER2** (Receptor 2 do Fator de Crescimento Epidérmico Humano) é um biomarcador de superfície celular fundamental na oncologia. A sua superexpressão em células tumorais confere maior agressividade à doença e, historicamente, estava associada a um pior prognóstico. No entanto, o HER2 é um excelente alvo terapêutico, e o desenvolvimento de terapias-alvo revolucionou o tratamento e a sobrevida dos pacientes.
+
+## Diagnóstico e Classificação
+
+A avaliação do status do HER2 é feita inicialmente por **Imuno-histoquímica (IHQ)** e, em casos indeterminados (IHQ 2+), utiliza-se a hibridização in situ, como **FISH, CISH ou SISH**, para confirmar a amplificação gênica.
+
+A classificação da expressão de HER2 foi recentemente expandida para guiar o uso de novas terapias:
+
+* **HER2 Positivo:** Caracteriza-se pela superexpressão da proteína HER2 (resultado IHQ 3+) ou pela amplificação do gene correspondente (resultado FISH/ISH positivo).
+* **HER2-low (Baixa expressão):** Definido como um resultado de IHQ 1+ ou IHQ 2+ com ISH negativo. Embora não seja considerado "HER2 positivo" nos moldes tradicionais, esse subgrupo tornou-se elegível para tratamentos específicos com Anticorpos Conjugados a Fármacos (ADCs), com base nos estudos *DESTINY-Breast04* e *DESTINY-Breast06*.
+* **HER2-ultra low (Expressão ultrabaixa):** Definido como IHQ 0, mas com uma coloração de membrana fraca ou incompleta (porém detectável). Assim como o HER2-low, também demonstra benefício e é elegível para tratamento com ADCs específicos, conforme evidenciado pelo estudo *DESTINY-Breast06*.
+
+## Abordagem Clínica e Tratamento
+
+A resposta aos tratamentos voltados para o HER2 varia de acordo com o estadiamento da doença e a classificação da expressão do biomarcador.
+
+### Cenário Neoadjuvante
+
+No tratamento antes da cirurgia (neoadjuvante) para tumores HER2 positivos, o padrão de excelência atual é o duplo bloqueio de HER2.
+
+* **Esquema Padrão:** Associação de **Trastuzumabe** e **Pertuzumabe** combinados a um taxano e **Carboplatina** (esquema **TCHP**).
+* **Observação:** Preferencialmente, realiza-se este esquema sem o uso de antraciclinas, com base nos resultados do estudo TRAIN-2.
+
+### Cenário Adjuvante
+
+No pós-operatório, o tratamento adjuvante visa erradicar a doença residual microscópica, utilizando terapias anti-HER2 para anular a agressividade conferida pela superexpressão do receptor e reduzir o risco de recidiva.
+
+### Cenário Metastático
+
+O tratamento da doença avançada é altamente responsivo a terapias-alvo e depende da expressão do receptor:
+
+* **Para HER2 Positivo:** Utiliza-se o bloqueio com anticorpos monoclonais (como Trastuzumabe e Pertuzumabe) e Anticorpos Conjugados a Fármacos (ADCs), como o T-DXd (Trastuzumabe deruxtecana) e o T-DM1.
+* **Para HER2-low e HER2-ultra low:** Pacientes com essas classificações beneficiam-se expressivamente do tratamento com o ADC **Trastuzumabe deruxtecana (T-DXd)**, que demonstrou alta eficácia nesses cenários clínicos inovadores.
+
+<!-- Ki67.md -->
+
+# Ki67
+O **Ki67** (ou Ki-67) é uma proteína nuclear que atua como um marcador direto de proliferação celular. A sua expressão no tecido tumoral indica a porcentagem de células malignas que estão em processo ativo de divisão. No câncer de mama, o índice de Ki67 é um fator prognóstico crucial, pois ajuda a determinar o ritmo de crescimento e o grau de agressividade da doença.
+
+## Diagnóstico e Avaliação
+
+A medição do índice de Ki67 é rotineiramente realizada na amostra da biópsia tumoral por meio do exame de **Imuno-histoquímica (IHQ)**. O resultado é expresso em porcentagem (%).
+
+* **Subtipagem Intrínseca:** O Ki67 é a principal ferramenta utilizada para subdividir e classificar tumores com receptores hormonais positivos (luminais) em dois grupos distintos:
+* **Luminal A:** Caracteriza-se por um baixo índice de proliferação celular (geralmente associado a um Ki67 menor que 20%), apontando para um tumor de crescimento mais lento e com melhor prognóstico anatômico.
+* **Luminal B:** Apresenta um alto índice de proliferação (Ki67 mais elevado, frequentemente maior ou igual a 20%), indicando um tumor de crescimento mais rápido e clinicamente mais agressivo.
+
+## Abordagem Clínica e Tratamento
+
+O valor do Ki67 influencia diretamente diversas tomadas de decisão ao longo do tratamento sistêmico, auxiliando a equipe médica a dosar a intensidade da terapia.
+
+### Cenário Neoadjuvante
+
+No planejamento do tratamento antes da cirurgia (neoadjuvância) para tumores luminais, o Ki67 é um forte balizador terapêutico:
+
+* **Indicação de Quimioterapia:** Tumores com Ki67 elevado (especialmente aqueles acima de 20% a 30%) apresentam maior atividade proliferativa celular. Como os agentes quimioterápicos atacam preferencialmente células em rápida divisão, índices altos de Ki67 aumentam significativamente a probabilidade de resposta à quimioterapia neoadjuvante.
+
+### Cenário Adjuvante
+
+No pós-operatório, o Ki67 ajuda a refinar as estratégias complementares para minimizar o risco de retorno (recidiva) da doença:
+
+* **Terapia-alvo (Abemaciclibe):** O Ki67 assumiu recentemente um papel preditivo fundamental na indicação de tratamentos adjuvantes modernos. Para pacientes com câncer de mama inicial HR+ (receptor hormonal positivo) e HER2 negativo que apresentam alto risco de recorrência clínico-patológica, um Ki67 igual ou superior a **20%** é um critério essencial para definir a elegibilidade para o uso do inibidor de ciclina **abemaciclibe** em combinação com a hormonioterapia.
+* **Apoio na Decisão Terapêutica:** Assim como na fase neoadjuvante, um Ki67 alto no pós-operatório (avaliado em conjunto com tamanho do tumor e acometimento dos linfonodos) frequentemente sustenta a decisão de incorporar a quimioterapia ao esquema adjuvante antes de seguir com o bloqueio hormonal exclusivo.
+
+<!-- MSI-H.md -->
+
+# MSI-H (Instabilidade Microssatélite Alta)
+A **instabilidade de microssatélites alta (MSI-H)** é um fenótipo molecular associado à deficiência do sistema de **reparo de incompatibilidades do DNA (MMR)**.
+
+## O que são microssatélites?
+
+Microssatélites são pequenas sequências repetitivas de DNA. Durante a replicação, essas regiões são particularmente suscetíveis a erros de pareamento e pequenas inserções ou deleções.
+
+Quando o sistema MMR está comprometido, esses erros podem se acumular e gerar **instabilidade de microssatélites**.
+
+## Genes relacionados
+
+As principais proteínas do sistema MMR são **MLH1, MSH2, MSH6 e PMS2**. Alterações nesse sistema podem ser germinativas, como nas síndromes de predisposição hereditária, ou adquiridas no próprio tumor.
+
+## Detecção
+
+A MSI pode ser avaliada por métodos como **reação em cadeia da polimerase (PCR)** ou sequenciamento. A deficiência de MMR também pode ser pesquisada por imuno-histoquímica das proteínas do sistema.
+
+MSI-H e deficiência de MMR são conceitos intimamente relacionados, mas não devem ser tratados como sinônimos absolutos em todos os métodos de avaliação.
+
+## Relevância clínica
+
+A MSI-H está associada, em muitos tumores, a maior carga de mutações e maior produção potencial de neoantígenos. Por isso, pode servir como biomarcador para imunoterapia em cenários específicos.
+
+No câncer de mama, MSI-H é incomum. Quando identificada, deve ser interpretada no contexto histológico, molecular e clínico do caso.
+
+<!-- PD-L1.md -->
+
+# PD-L1
+A **PD-L1** (Ligante de Morte Celular Programada 1) é uma proteína transmembrana expressa na superfície celular, tanto em células tumorais quanto em células do sistema imune. Ela atua como um "freio" do sistema imunológico: ao se ligar ao receptor PD-1 nos linfócitos T, a PD-L1 inativa essas células de defesa, permitindo que o tumor escape do ataque imune. No câncer de mama, especialmente no subtipo triplo-negativo, a expressão de PD-L1 é um biomarcador preditivo essencial para guiar o uso de imunoterapias, que bloqueiam essa interação e reativam a resposta imunológica contra o câncer.
+
+## Diagnóstico e Avaliação
+
+A pesquisa da expressão de PD-L1 é realizada através do exame de **Imuno-histoquímica (IHQ)** em amostras de biópsia tumoral. A interpretação dos resultados na prática clínica atual baseia-se em sistemas de pontuação específicos:
+
+* **Escore Positivo Combinado (CPS - *Combined Positive Score*):** É a métrica padrão atual. O CPS calcula a proporção de todas as células que expressam PD-L1 (incluindo células tumorais, linfócitos e macrófagos) em relação ao número total de células tumorais viáveis. No câncer de mama, um resultado de **CPS ≥ 10** é o principal ponto de corte (cutoff) para classificar o tumor como positivo e elegível para a imunoterapia no cenário metastático.
+
+## Abordagem Clínica e Tratamento
+
+A relevância da testagem da PD-L1 e a indicação de imunoterapia dependem diretamente do estadiamento da doença, tendo seu principal papel consolidado no **câncer de mama triplo-negativo (CMTN)**.
+
+### Cenário Neoadjuvante
+
+No tratamento pré-operatório de tumores triplo-negativos iniciais de alto risco ou localmente avançados, a imunoterapia tornou-se o padrão de cuidado.
+
+* **Uso Independente de PD-L1:** A adição do imunoterápico **Pembrolizumabe** ao esquema de quimioterapia neoadjuvante aumenta significativamente as taxas de resposta patológica completa (baseado no estudo *KEYNOTE-522*). É fundamental ressaltar que, neste cenário inicial, o benefício da imunoterapia ocorre **independentemente** do status do biomarcador. Portanto, não é obrigatório testar a PD-L1 para prescrever o tratamento na fase neoadjuvante.
+
+### Cenário Metastático
+
+Na doença avançada ou metastática, o cenário muda, e a PD-L1 torna-se um biomarcador estritamente obrigatório e preditivo para a tomada de decisão.
+
+* **Terapia Direcionada:** Para pacientes com câncer de mama triplo-negativo metastático, a adição de **Pembrolizumabe** à quimioterapia de primeira linha está indicada **exclusivamente** para aqueles tumores que apresentam expressão de PD-L1 com **CPS ≥ 10** (conforme os achados do estudo *KEYNOTE-355*).
+* **Direcionamento Terapêutico:** Pacientes com tumores metastáticos com CPS inferior a 10 (negativos para PD-L1) não demonstram benefício significativo com a imunoterapia e devem ser direcionados para outras abordagens sistêmicas, como quimioterapias exclusivas ou anticorpos conjugados a fármacos (ADCs).
+
+<!-- PIK3CA.md -->
+
+# PIK3CA
+O gene **PIK3CA** é responsável por codificar uma proteína crucial na via de sinalização PI3K/AKT/mTOR, que regula a sobrevivência, a proliferação e o metabolismo celular. No câncer de mama, especialmente no subtipo com receptor hormonal positivo (HR+) e HER2 negativo, mutações neste gene são extremamente comuns (presentes em cerca de 40% dos casos). Essas mutações ativadoras causam uma hiperestimulação contínua dessa via, promovendo o crescimento tumoral e contribuindo diretamente para o desenvolvimento de resistência à terapia endócrina padrão.
+
+## Diagnóstico e Avaliação
+
+A pesquisa por mutações no gene *PIK3CA* é fundamental para o planejamento terapêutico de pacientes cujo tumor progrediu após os tratamentos iniciais. A detecção pode ser realizada pelas seguintes metodologias:
+
+* **Biópsia Líquida (Pesquisa em ctDNA):** A análise do DNA tumoral circulante no sangue é uma alternativa validada, rápida e menos invasiva para detectar a mutação em tempo real no cenário metastático.
+* **Sequenciamento de Nova Geração (NGS) ou PCR:** Pode ser realizado diretamente no tecido tumoral, seja a partir do material arquivado da biópsia do tumor primário ou de uma nova biópsia da lesão metastática.
+
+## Abordagem Clínica e Tratamento
+
+A presença de mutação patogênica no *PIK3CA* atua como um biomarcador preditivo indispensável para a prescrição de tratamentos que bloqueiam especificamente essa via de escape do tumor.
+
+### Cenário Metastático
+
+A utilidade clínica deste biomarcador concentra-se em pacientes com câncer de mama avançado ou metastático (HR+ / HER2 negativo) que apresentaram progressão da doença durante ou após a hormonioterapia:
+
+* **Inibidores de PI3K (Alpelisibe):** A identificação da mutação torna a paciente elegível para o uso de **alpelisibe**, a primeira terapia-alvo específica aprovada para inibir a proteína PI3K alterada. O medicamento é administrado em combinação com o fulvestranto e demonstrou eficácia clínica substancial no controle da doença.
+* **Inibidores de AKT (Capivasertibe):** Como a proteína PI3K atua em conjunto com a AKT e a PTEN na mesma cascata de sinalização celular, pacientes com mutações no *PIK3CA* também se enquadram nos critérios de elegibilidade para o uso do inibidor de AKT **capivasertibe** (também associado ao fulvestranto), oferecendo uma importante alternativa terapêutica direcionada.
+* **Manejo e Acompanhamento:** O uso dessas terapias-alvo exige um monitoramento clínico rigoroso, pois o bloqueio dessa via metabólica pode causar efeitos adversos específicos, como hiperglicemia (aumento do açúcar no sangue), que requerem acompanhamento laboratorial contínuo.
+
+<!-- RET.md -->
+
+# RET (Fusão/Mutação)
+O **RET** codifica um receptor tirosina quinase envolvido no desenvolvimento e na sinalização celular. Alterações ativadoras de RET podem funcionar como eventos condutores em diferentes neoplasias.
+
+## Principais alterações
+
+- **Fusões de RET:** formam genes de fusão que podem levar à ativação constitutiva do receptor.
+- **Mutações ativadoras:** podem ocorrer no domínio quinase ou em outras regiões funcionais do gene.
+- **Alterações germinativas de RET:** estão associadas principalmente a síndromes hereditárias de neoplasia endócrina múltipla do tipo 2 e carcinoma medular de tireoide familiar.
+
+## Detecção
+
+Fusões e mutações de RET podem ser identificadas por diferentes métodos moleculares, incluindo sequenciamento. A escolha do teste depende do tipo de alteração que se pretende detectar.
+
+## Relevância clínica
+
+RET é um exemplo de alteração molecular que pode funcionar simultaneamente como marcador biológico e como alvo terapêutico. Inibidores seletivos de RET existem para tumores com alterações apropriadas. Como a importância clínica de RET varia muito entre os tumores, seus usos terapêuticos devem ser descritos em páginas específicas.
+
+<!-- Receptores Hormonais (RE-RP-RH).md -->
+
+# Receptores Hormonais (RE/RP/RH)
+O status dos **Receptores Hormonais (RH)** — que compreende o Receptor de Estrogênio (RE) e o Receptor de Progesterona (RP) — é um dos pilares essenciais na caracterização, prognóstico e tratamento do câncer de mama. Quando as células tumorais expressam esses receptores, significa que o crescimento do tumor é ativamente estimulado pelos hormônios femininos circulantes no corpo. Tumores que apresentam essa característica são frequentemente classificados como "luminais" e representam a maioria dos diagnósticos de câncer de mama, destacando-se por serem altamente responsivos a tratamentos que bloqueiam essa via hormonal.
+
+## Diagnóstico e Avaliação
+
+A determinação do status dos receptores hormonais é realizada de forma padronizada em todas as amostras de câncer de mama (seja na biópsia inicial ou na peça cirúrgica) por meio de **Imuno-histoquímica (IHQ)**.
+
+* **Critério de Positividade:** Um tumor é considerado positivo para receptores hormonais (RH+) quando a avaliação por IHQ detecta a expressão de RE ou RP em **1% ou mais** das células tumorais testadas.
+* **Baixa Expressão (Low Positive):** Tumores com expressão de RE entre 1% e 10% são frequentemente classificados como "positivos baixos". Na prática clínica, a biologia e o comportamento desses tumores tendem a se assemelhar mais aos tumores triplo-negativos, o que exige atenção especial no planejamento terapêutico.
+
+## Abordagem Clínica e Tratamento
+
+A presença de receptores hormonais dita que a terapia endócrina (hormonioterapia) será a espinha dorsal do tratamento em praticamente todas as fases da doença.
+
+### Cenário Neoadjuvante
+
+No tratamento antes da cirurgia, a abordagem depende do perfil de proliferação do tumor (frequentemente avaliado pelo Ki67) e do status do HER2:
+
+* **Quimioterapia vs. Hormonioterapia:** Tumores RH+ com alta proliferação celular (Luminal B) geralmente recebem quimioterapia neoadjuvante. Por outro lado, para tumores com baixa proliferação (Luminal A) ou para pacientes que não têm condições clínicas para a quimioterapia, a hormonioterapia neoadjuvante pode ser uma estratégia eficaz para reduzir o volume tumoral antes do procedimento cirúrgico.
+
+### Cenário Adjuvante
+
+No pós-operatório, o objetivo principal é bloquear o estímulo hormonal para eliminar eventuais células micrometastáticas e prevenir a recidiva da doença.
+
+* **Hormonioterapia Padrão:** Pacientes com tumores RH+ recebem terapia endócrina adjuvante (como o Tamoxifeno ou Inibidores de Aromatase, como anastrozol, letrozol ou exemestano) tipicamente por um período que varia de 5 a 10 anos.
+* **Escalonamento de Tratamento:** Em casos de alto risco de recorrência clínico-patológica (envolvimento de múltiplos linfonodos, tumores grandes ou Ki67 elevado), terapias-alvo como inibidores de ciclina (ex: abemaciclibe ou ribociclibe) são frequentemente adicionadas à hormonioterapia padrão.
+
+### Cenário Metastático
+
+Para a doença avançada ou metastática que expressa receptores hormonais e é HER2 negativa, o tratamento prioritário visa maximizar o bloqueio endócrino e reverter possíveis resistências.
+
+* **Combinação com Terapias-Alvo:** A primeira linha de tratamento padrão envolve a combinação de um agente de hormonioterapia (inibidor de aromatase ou fulvestranto) com um **inibidor de CDK4/6** (palbociclibe, ribociclibe ou abemaciclibe), o que demonstrou aumentar significativamente a sobrevida das pacientes.
+* **Tratamentos Sequenciais Guiados por Biomarcadores:** À medida que o tumor desenvolve resistência à terapia inicial, novos exames moleculares são solicitados para buscar mutações adquiridas. Dependendo dos resultados, a estratégia é ajustada utilizando terapias direcionadas, como inibidores de PI3K (para mutações em *PIK3CA*), inibidores de AKT (para alterações em *AKT1/PTEN*) ou SERDs como o elacestranto (para mutações em *ESR1*).
+
+<!-- TMB-H.md -->
+
+# TMB-H (Carga Mutacional Alta)
+A **carga mutacional tumoral (TMB)** representa o número de determinadas alterações somáticas identificadas por unidade de DNA analisado. **TMB-H** indica um valor elevado segundo o método e o limiar utilizados.
+
+## Relação com a imunidade
+
+Uma carga mutacional mais alta pode aumentar a probabilidade de surgirem alterações que produzam **neoantígenos**. Isso pode tornar o tumor mais reconhecível pelo sistema imunológico, mas a relação não é determinística.
+
+TMB e **MSI-H/dMMR** são biomarcadores relacionados, porém distintos. Um resultado de TMB elevado não demonstra, por si só, deficiência de MMR.
+
+## Mensuração
+
+A TMB costuma ser estimada por técnicas de sequenciamento, frequentemente a partir de painéis genômicos. Os valores podem variar entre plataformas e métodos, portanto o resultado precisa ser interpretado no contexto do teste utilizado.
+
+## Relevância clínica
+
+A TMB pode ter valor preditivo para imunoterapia em determinados cenários. A FDA utiliza o limiar de **10 mutações/Mb** para uma indicação específica de pembrolizumabe em tumores sólidos irressecáveis ou metastáticos que tenham progredido após tratamento prévio e para os quais não haja alternativa satisfatória. Isso é uma indicação regulatória específica, não uma definição universal de elegibilidade para imunoterapia.
+
+No câncer de mama, TMB-H é relativamente incomum e deve ser interpretada juntamente com histologia, biomarcadores e contexto clínico.
+
+<!-- Trop-2.md -->
+
+# Trop-2
+A **Trop-2** (Antígeno de Superfície Celular Trofoblástica 2) é uma glicoproteína transmembrana superexpressa em diversos tipos de tumores sólidos, incluindo o câncer de mama. No contexto oncológico atual, a sua importância reside no fato de ser um alvo altamente eficaz para uma nova classe de medicamentos conhecidos como Anticorpos Conjugados a Fármacos (ADCs), revolucionando especialmente o tratamento de subtipos mais agressivos da doença.
+
+## Diagnóstico e Avaliação
+
+A presença da proteína Trop-2 na superfície das células tumorais pode ser avaliada por meio de **Imuno-histoquímica (IHQ)** em amostras de tecido. No entanto, há uma particularidade clínica importante em relação a este biomarcador:
+
+* **Testagem Não Obrigatória:** Diferente de biomarcadores como o HER2 ou o PD-L1, a testagem rotineira para quantificar a expressão de Trop-2 atualmente **não é exigida** para a prescrição das terapias-alvo direcionadas a ele. Os estudos clínicos demonstraram que o benefício dos medicamentos ocorre de forma ampla, independentemente do nível de expressão da proteína detectado nos testes laboratoriais convencionais.
+
+## Abordagem Clínica e Tratamento
+
+A utilidade clínica do Trop-2 como alvo terapêutico consolidou-se principalmente nas fases avançadas da doença, oferecendo alternativas de tratamento altamente eficazes quando outras opções falham.
+
+### Cenário Metastático
+
+O Trop-2 é o alvo direto do **Sacituzumabe govitecana**, um Anticorpo Conjugado a Fármaco (ADC) que atua ligando-se à proteína na superfície da célula para entregar uma carga quimioterápica letal diretamente no interior do tumor (efeito "Cavalo de Troia").
+
+* **Câncer de Mama Triplo-Negativo:** O uso deste ADC tornou-se um pilar de tratamento fundamental para pacientes com câncer de mama triplo-negativo metastático que já receberam terapias sistêmicas prévias, demonstrando ganhos muito expressivos no controle da doença e na sobrevida global.
+* **Câncer de Mama HR+ / HER2-:** Mais recentemente, o benefício da terapia anti-Trop-2 foi expandido. Pacientes com tumores que expressam receptores hormonais (HR+) e são HER2 negativos, e que já progrediram após tratamentos com terapia endócrina e quimioterapia, também são elegíveis para o tratamento com Sacituzumabe govitecana, ampliando o horizonte de cuidados para este grupo.
+
+<!-- index.md -->
+
+# Biomarcadores
+Os biomarcadores são características moleculares, genéticas ou bioquímicas essenciais na oncologia de precisão. No câncer de mama, eles são as ferramentas centrais utilizadas para compreender a biologia do tumor, prever o comportamento da doença e, fundamentalmente, guiar a escolha dos tratamentos sistêmicos mais eficazes e personalizados para cada paciente.

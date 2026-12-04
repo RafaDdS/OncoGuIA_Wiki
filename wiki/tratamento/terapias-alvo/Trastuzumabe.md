@@ -11,11 +11,11 @@ status: "draft"
 
 # Trastuzumabe
 
-O **trastuzumabe** (nome comercial Herceptin) é um anticorpo monoclonal humanizado recombinante direcionado ao domínio extracelular IV do receptor HER2. Foi o primeiro agente anti-HER2 aprovado e permanece como pilar do tratamento do [[Câncer de Mama (Visão Geral)|câncer de mama]] [[HER2|HER2-positivo]] em todos os cenários.
+O **trastuzumabe** (nome comercial Herceptin) é um anticorpo monoclonal humanizado recombinante direcionado ao domínio extracelular IV do receptor [[HER2]]. Foi o primeiro agente anti-HER2 aprovado e permanece como pilar do tratamento do [[Câncer de Mama (Visão Geral)|câncer de mama]] [[Subtipo HER2-positivo|HER2-positivo]] em todos os cenários.
 
 ## Mecanismo de Ação
 
-O trastuzumabe liga-se ao HER2, inibindo a dimerização do receptor e a sinalização downstream pelas vias PI3K/AKT e MAPK. Também induz citotoxicidade celular dependente de anticorpo (ADCC) e reduz a clivagem do domínio extracelular do HER2. A combinação com [[tratamento/quimioterapia/index|quimioterapia]] potencializa a apoptose das células tumorais.
+O trastuzumabe liga-se ao HER2, inibindo a dimerização do receptor e a sinalização downstream pelas vias [[Transdução de Sinal|PI3K]]/AKT e MAPK. Também induz citotoxicidade celular dependente de anticorpo (ADCC) e reduz a clivagem do domínio extracelular do HER2. A combinação com [[tratamento/quimioterapia/index|quimioterapia]] potencializa a [[Apoptose|apoptose]] das células tumorais.
 
 ## Indicações
 

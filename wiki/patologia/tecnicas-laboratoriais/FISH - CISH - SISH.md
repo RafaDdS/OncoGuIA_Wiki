@@ -17,7 +17,7 @@ status: "draft"
 
 # FISH / CISH / SISH
 
-**FISH** (hibridização in situ fluorescente), **CISH** (cromogênica) e **SISH** (prata) são técnicas de **hibridização in situ** que detectam amplificação gênica ou rearranjos cromossômicos em amostras de tecido fixadas em parafina. No [[Câncer de Mama (Visão Geral)|câncer de mama]], são utilizadas principalmente para **confirmação do status HER2** em casos de [[Imuno-histoquímica (IHQ)|IHQ]] 2+ (indeterminado) conforme algoritmo [[ASCO]]/CAP.
+**FISH** (hibridização in situ fluorescente), **CISH** (cromogênica) e **SISH** (prata) são técnicas de **hibridização in situ** que detectam amplificação gênica ou rearranjos cromossômicos em amostras de tecido fixadas em parafina. No [[Câncer de Mama (Visão Geral)|câncer de mama]], são utilizadas principalmente para **confirmação do status [[HER2]]** em casos de [[Imuno-histoquímica (IHQ)|IHQ]] 2+ (indeterminado) conforme algoritmo [[ASCO]]/CAP.
 
 ## Princípios Técnicos
 
@@ -40,7 +40,7 @@ status: "draft"
 
 - **Confirmação de HER2 amplificado** em casos IHQ 2+ (NE ALTO, [[Sociedade Brasileira de Oncologia Clínica (SBOC)|SBOC]] 2026)
 - **Reavaliação de HER2** em biópsias metastáticas (discrepância potencial com o tumor primário)
-- **Avaliação de [[HER2|HER2-low]]** (IHQ 1+ ou IHQ 2+/ISH negativo): relevante para elegibilidade a [[T-DXd (Trastuzumabe Deruxtecana)|T-DXd]] (SBOC 2026)
+- **Avaliação de [[HER2-low e HER2-ultralow|HER2-low]]** (IHQ 1+ ou IHQ 2+/ISH negativo): relevante para elegibilidade a [[T-DXd (Trastuzumabe Deruxtecana)|T-DXd]] (SBOC 2026)
 - **Alternativas entre técnicas**: CISH e SISH têm equivalência diagnóstica à FISH e são preferidas quando microscopia de fluorescência não está disponível
 
 ## Vantagens e Limitações

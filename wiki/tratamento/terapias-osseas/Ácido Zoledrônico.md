@@ -14,7 +14,7 @@ O **ácido zoledrônico** é um bifosfonado nitrogenado de terceira geração, p
 
 ## Mecanismo de Ação
 
-O ácido zoledrônico liga-se à hidroxiapatita óssea e, durante a reabsorção osteoclástica, é liberado e internalizado pelos osteoclastos, inibindo a via do mevalonato (enzima farnesil pirofosfato sintase). Isso leva à perda da borda em escova osteoclástica, redução da atividade osteoclástica e indução de apoptose. Seus efeitos antitumorais adicionais incluem inibição da adesão e invasão tumoral no microambiente ósseo e modulação imune.
+O ácido zoledrônico liga-se à hidroxiapatita óssea e, durante a reabsorção osteoclástica, é liberado e internalizado pelos osteoclastos, inibindo a via do mevalonato (enzima farnesil pirofosfato sintase). Isso leva à perda da borda em escova osteoclástica, redução da atividade osteoclástica e indução de [[Apoptose|apoptose]]. Seus efeitos antitumorais adicionais incluem inibição da adesão e invasão tumoral no microambiente ósseo e modulação imune.
 
 ## Indicações no Câncer de Mama
 

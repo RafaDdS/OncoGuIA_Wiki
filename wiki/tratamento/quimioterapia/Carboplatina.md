@@ -19,7 +19,7 @@ A carboplatina forma **adutos de platina-DNA** intracadeia e intercadeia, levand
 ## Indicações no Câncer de Mama
 
 - **TNBC [[Estádios (0–IV)|estádios]] II/III (neoadjuvante):** adicionada ao regime antraciclina-taxano, aumenta significativamente a taxa de [[Resposta Patológica Completa (RPC)|resposta patológica completa (RPC)]]
-- **Metastático:** combinação com taxanos em pacientes com mutação germinativa em BRCA ou TNBC avançado
+- **Metastático:** combinação com taxanos em pacientes com [[Mutação|mutação]] germinativa em BRCA ou TNBC avançado
 - **Segunda linha metastática:** em combinação com [[Inibidores de PARP (iPARP) – Classe|inibidores de PARP]] ou outros agentes
 
 ## Evidências

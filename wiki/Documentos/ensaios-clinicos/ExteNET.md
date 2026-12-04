@@ -15,10 +15,10 @@ Martin M, Holmes FA, Ejlertsen B, et al. (2017 — análise de 5 anos)
 2017 (análise de 5 anos; publicação original 2016)
 
 ## Delineamento (Métodos):
-Estudo de fase III, multicêntrico, duplo-cego, controlado por placebo, randomizado 1:1 (NCT00878709). Randomizou **2.840 mulheres** com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial operável [[HER2|HER2-positivo]] ([[Estádios (0–IV)|estádios]] 1–3c), que completaram [[tratamento/quimioterapia/index|quimioterapia]] neoadjuvante/adjuvante e [[Trastuzumabe|trastuzumabe]], para receber [[Neratinibe|neratinibe]] 240 mg/dia oral por 1 ano (n=1.420) ou placebo (n=1.420). Estratificação por status de [[Receptores Hormonais (RE-RP-RH)|receptores hormonais]], status nodal (0 vs 1–3 vs ≥4) e esquema de trastuzumabe (sequencial vs concomitante). Endpoint primário da análise de 5 anos: sobrevida livre de doença invasiva (SLDi), por intenção de tratar.
+Estudo de fase III, multicêntrico, duplo-cego, controlado por placebo, randomizado 1:1 (NCT00878709). Randomizou **2.840 mulheres** com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial operável [[Subtipo HER2-positivo|HER2-positivo]] ([[Estádios (0–IV)|estádios]] 1–3c), que completaram [[tratamento/quimioterapia/index|quimioterapia]] neoadjuvante/adjuvante e [[Trastuzumabe|trastuzumabe]], para receber [[Neratinibe|neratinibe]] 240 mg/dia oral por 1 ano (n=1.420) ou placebo (n=1.420). Estratificação por status de [[Receptores Hormonais (RE-RP-RH)|receptores hormonais]], status nodal (0 vs 1–3 vs ≥4) e esquema de trastuzumabe (sequencial vs concomitante). Endpoint primário da análise de 5 anos: sobrevida livre de doença invasiva (SLDi), por intenção de tratar.
 
 ## Objetivos:
-Avaliar se um ano de neratinibe adjuvante estendido, após quimioterapia e trastuzumabe, reduz recorrências em câncer de mama inicial HER2-positivo, incluindo toxicidade de longo prazo.
+Avaliar se um ano de neratinibe adjuvante estendido, após quimioterapia e trastuzumabe, reduz recorrências em câncer de mama inicial [[HER2]]-positivo, incluindo toxicidade de longo prazo.
 
 ## Resultados e Impacto Clínico:
 

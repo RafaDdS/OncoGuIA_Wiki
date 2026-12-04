@@ -22,7 +22,7 @@ O **carcinoma ductal in situ (CDIS)** é uma lesão neoplásica não invasiva, c
 - **Graduação nuclear (WHO):** baixo, intermediário ou alto grau nuclear — baseada no pleomorfismo nuclear, tamanho nuclear e atividade mitótica. Grau nuclear alto associado a maior risco de recidiva
 - **Architecture:** padrões sólido, cribriforme, micropapilífero, papilífero e comedo (necrose central)
 - **Necrose:** presença de necrose comedônica é fator prognóstico independente para recidiva local ([[Sociedade Brasileira de Oncologia Clínica (SBOC)|SBOC]] 2026)
-- **Subtipo molecular:** o CDIS compartilha alterações genéticas com o carcinoma invasivo (amplificação [[HER2]] em 20–30% dos CDIS de alto grau), mas com menor frequência de perda de PTEN e mutação TP53
+- **Subtipo molecular:** o CDIS compartilha alterações genéticas com o carcinoma invasivo (amplificação [[HER2]] em 20–30% dos CDIS de alto grau), mas com menor frequência de perda de PTEN e [[Mutação|mutação]] TP53
 
 ## Diagnóstico
 

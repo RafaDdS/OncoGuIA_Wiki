@@ -26,7 +26,7 @@ A atualização do endosso da [[ASCO|American Society of Clinical Oncology]] à 
 A recomendação da USPSTF (U.S. Preventive Services Task Force) aborda a avaliação de risco, o aconselhamento genético e o teste genético para mutações potencialmente prejudiciais em **[[BRCA1 - BRCA2|BRCA1/2]]**.
 
 - Mutações prejudiciais de BRCA1/2 estão associadas a maior risco de câncer de mama, ovário, tuba e peritônio; ocorrem em cerca de **1 em 300 a 500 mulheres** na população geral e respondem por **5–10% dos casos de câncer de mama** e 15% dos de ovário.
-- Para mulheres com histórico pessoal/familiar ou ancestralidade associados a maior risco de mutação, há evidência adequada de que os benefícios da avaliação de risco, aconselhamento genético, teste e intervenções são **moderados**.
+- Para mulheres com histórico pessoal/familiar ou ancestralidade associados a maior risco de [[Mutação|mutação]], há evidência adequada de que os benefícios da avaliação de risco, aconselhamento genético, teste e intervenções são **moderados**.
 - Para mulheres sem tal histórico ou ancestralidade, os benefícios são **pequenos ou nulos**.
 - Recomenda-se a triagem de mulheres com histórico familiar sugestivo ou ancestralidade de risco (ex.: judeus Ashkenazi) para possível aconselhamento e teste, evitando o teste indiscriminado na população geral de baixo risco.
 

@@ -264,6 +264,13 @@ def print_stats(graph, dangling):
             break
         print(f"    {count:3d}  {name}")
 
+    total_degree = {n: graph.in_degree(n) + graph.out_degree(n) for n in graph.nodes}
+    least_connected = sorted(total_degree.items(), key=lambda x: x[1])
+    least_connected = [(n, d) for n, d in least_connected if d > 0][:10]
+    print("\nLeast connected pages (lowest total degree, excluding isolated):")
+    for name, degree in least_connected:
+        print(f"    {degree:3d}  {name}")
+
     if dangling:
         print(f"\nDangling links (target title not found in wiki): {len(dangling)}")
         for source, target, path in dangling[:20]:

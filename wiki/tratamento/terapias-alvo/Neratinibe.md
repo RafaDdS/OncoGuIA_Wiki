@@ -11,11 +11,11 @@ status: "draft"
 
 # Neratinibe
 
-O **neratinibe** (Nerlynx) é um inibidor de tirosina quinase (TKI) irreversível, pan-HER, que bloqueia a atividade enzimática intracelular do HER1 (EGFR), HER2 e HER4. Diferentemente dos anticorpos monoclonais, o neratinibe atravessa a barreira hematoencefálica, conferindo atividade em metástases do sistema nervoso central.
+O **neratinibe** (Nerlynx) é um inibidor de tirosina quinase (TKI) irreversível, pan-HER, que bloqueia a atividade enzimática intracelular do HER1 (EGFR), [[HER2]] e HER4. Diferentemente dos anticorpos monoclonais, o neratinibe atravessa a barreira hematoencefálica, conferindo atividade em metástases do sistema nervoso central.
 
 ## Indicação
 
-O neratinibe é indicado na **adjuvância estendida** para pacientes [[HER2|HER2+]]/[[Receptores Hormonais (RE-RP-RH)|RH]]+ com [[Doença Residual|doença residual]] após neoadjuvância ([[Sociedade Brasileira de Oncologia Clínica (SBOC)|SBOC]] 2026, NE ALTO/FR FRACA). Deve ser iniciado após a conclusão de 1 ano de [[Trastuzumabe|trastuzumabe]] adjuvante, na dose de 240 mg/dia (6 comprimidos de 40 mg) por 1 ano. O estudo [[ExteNET]] demonstrou benefício na SLD em 5 anos: 90,2% vs 87,7% (HR 0,73), com maior benefício no subgrupo RH+/doença residual.
+O neratinibe é indicado na **adjuvância estendida** para pacientes [[Subtipo HER2-positivo|HER2+]]/[[Receptores Hormonais (RE-RP-RH)|RH]]+ com [[Doença Residual|doença residual]] após neoadjuvância ([[Sociedade Brasileira de Oncologia Clínica (SBOC)|SBOC]] 2026, NE ALTO/FR FRACA). Deve ser iniciado após a conclusão de 1 ano de [[Trastuzumabe|trastuzumabe]] adjuvante, na dose de 240 mg/dia (6 comprimidos de 40 mg) por 1 ano. O estudo [[ExteNET]] demonstrou benefício na SLD em 5 anos: 90,2% vs 87,7% (HR 0,73), com maior benefício no subgrupo RH+/doença residual.
 
 ## Evidências
 

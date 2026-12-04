@@ -45,7 +45,7 @@ A USG é o exame de escolha para avaliação dos **linfonodos axilares**, podend
 - **[[Punção Aspirativa por Agulha Fina (PAAF)]]** para citologia
 - **[[Core Biopsy]]** para histologia de linfonodos suspeitos
 
-É fundamental quando o status linfonodal pode alterar a conduta terapêutica, como na indicação de [[Tratamento Neoadjuvante (Conceito)|tratamento neoadjuvante]] em tumores [[HER2|HER2+]] ou triplo-negativos.
+É fundamental quando o status linfonodal pode alterar a conduta terapêutica, como na indicação de [[Tratamento Neoadjuvante (Conceito)|tratamento neoadjuvante]] em tumores [[Subtipo HER2-positivo|HER2+]] ou triplo-negativos.
 
 ## Sistema BI-RADS
 

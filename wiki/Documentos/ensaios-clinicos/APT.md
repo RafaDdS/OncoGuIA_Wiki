@@ -16,10 +16,10 @@ Tolaney SM, Barry WT, Dang CT, Yardley DA, Moy B, Marcom PK, et al. (2015)
 2015
 
 ## Delineamento (Métodos):
-Estudo não controlado, de grupo único, multicêntrico, iniciado por investigador (NCT00542451). Incluiu **406 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial [[HER2|HER2-positivo]] e tumores de até 3 cm na maior dimensão, predominantemente estádio I. As pacientes receberam [[Trastuzumabe|trastuzumabe]] semanal com paclitaxel por 12 semanas, seguidos de 9 meses de monoterapia com trastuzumabe. Endpoint primário: sobrevida livre de doença invasiva.
+Estudo não controlado, de grupo único, multicêntrico, iniciado por investigador (NCT00542451). Incluiu **406 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial [[Subtipo HER2-positivo|HER2-positivo]] e tumores de até 3 cm na maior dimensão, predominantemente estádio I. As pacientes receberam [[Trastuzumabe|trastuzumabe]] semanal com paclitaxel por 12 semanas, seguidos de 9 meses de monoterapia com trastuzumabe. Endpoint primário: sobrevida livre de doença invasiva.
 
 ## Objetivos:
-Avaliar a eficácia do paclitaxel semanal combinado com trastuzumabe como [[Tratamento Adjuvante (Conceito)|tratamento adjuvante]] em pacientes com câncer de mama inicial HER2-positivo e linfonodo negativo, população geralmente excluída dos estudos-pivô adjuvantes de trastuzumabe.
+Avaliar a eficácia do paclitaxel semanal combinado com trastuzumabe como [[Tratamento Adjuvante (Conceito)|tratamento adjuvante]] em pacientes com câncer de mama inicial [[HER2]]-positivo e linfonodo negativo, população geralmente excluída dos estudos-pivô adjuvantes de trastuzumabe.
 
 ## Resultados e Impacto Clínico:
 

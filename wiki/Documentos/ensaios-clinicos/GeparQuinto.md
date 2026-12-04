@@ -15,10 +15,10 @@ Untch M, von Minckwitz G, Gerber B, et al. (2018 — análise de sobrevida)
 2018 (análise de sobrevida; estudo G5/GBG 44)
 
 ## Delineamento (Métodos):
-Estudo de fase III, multicêntrico (GBG 44), randomizado, no cenário neoadjuvante. Incluiu **615 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] [[HER2|HER2-positivo]], que receberam epirrubicina + ciclofosfamida (EC) seguida de docetaxel em combinação com [[Trastuzumabe|trastuzumabe]] (braço ECH-[[TH - THP|TH]]; n=307) ou lapatinibe (braço ECL-TL; n=308). Todos receberam trastuzumabe adjuvante (12 meses no braço ECH-TH; 18 meses no ECL-TL). Análise de longo prazo com [[Seguimento Pós-Tratamento|seguimento]] mediano de 55 meses; endpoints: sobrevida livre de doença (SLD), SLD à distância (SLDD) e [[Sobrevida Global (SG)|sobrevida global (SG)]].
+Estudo de fase III, multicêntrico (GBG 44), randomizado, no cenário neoadjuvante. Incluiu **615 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] [[Subtipo HER2-positivo|HER2-positivo]], que receberam epirrubicina + ciclofosfamida (EC) seguida de docetaxel em combinação com [[Trastuzumabe|trastuzumabe]] (braço ECH-[[TH - THP|TH]]; n=307) ou lapatinibe (braço ECL-TL; n=308). Todos receberam trastuzumabe adjuvante (12 meses no braço ECH-TH; 18 meses no ECL-TL). Análise de longo prazo com [[Seguimento Pós-Tratamento|seguimento]] mediano de 55 meses; endpoints: sobrevida livre de doença (SLD), SLD à distância (SLDD) e [[Sobrevida Global (SG)|sobrevida global (SG)]].
 
 ## Objetivos:
-Avaliar os desfechos de longo prazo (SLD, SLDD, SG) da adição de trastuzumabe ou lapatinibe à [[tratamento/quimioterapia/index|quimioterapia]] neoadjuvante em câncer de mama HER2-positivo e a correlação com [[Resposta Patológica Completa (RPC)|resposta patológica completa (RPC)]].
+Avaliar os desfechos de longo prazo (SLD, SLDD, SG) da adição de trastuzumabe ou lapatinibe à [[tratamento/quimioterapia/index|quimioterapia]] neoadjuvante em câncer de mama [[HER2]]-positivo e a correlação com [[Resposta Patológica Completa (RPC)|resposta patológica completa (RPC)]].
 
 ## Resultados e Impacto Clínico:
 

@@ -15,10 +15,10 @@ von Minckwitz G, Procter M, de Azambuja E, Zardavas D, Benyunes M, Viale G, et a
 2017 (análise primária) e 2025 (análise final de OS)
 
 ## Delineamento (Métodos):
-Estudo de fase III, multicêntrico, randomizado, duplo-cego (NCT01358877). Randomizou **4.804 pacientes** (intenção de tratar) com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial operável [[HER2|HER2-positivo]], linfonodo-positivo ou linfonodo-negativo de alto risco, entre novembro de 2011 e agosto de 2013, para receber [[Pertuzumabe|pertuzumabe]] + [[Trastuzumabe|trastuzumabe]] + [[tratamento/quimioterapia/index|quimioterapia]] (P+T+QT; n=2.400) ou placebo + trastuzumabe + quimioterapia (Pla+T+QT; n=2.404). Endpoint primário: sobrevida livre de doença invasiva (SLDi). Análise final pré-especificada de [[Sobrevida Global (SG)|sobrevida global (SG)]] com 11,3 anos de [[Seguimento Pós-Tratamento|seguimento]] mediano.
+Estudo de fase III, multicêntrico, randomizado, duplo-cego (NCT01358877). Randomizou **4.804 pacientes** (intenção de tratar) com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial operável [[Subtipo HER2-positivo|HER2-positivo]], linfonodo-positivo ou linfonodo-negativo de alto risco, entre novembro de 2011 e agosto de 2013, para receber [[Pertuzumabe|pertuzumabe]] + [[Trastuzumabe|trastuzumabe]] + [[tratamento/quimioterapia/index|quimioterapia]] (P+T+QT; n=2.400) ou placebo + trastuzumabe + quimioterapia (Pla+T+QT; n=2.404). Endpoint primário: sobrevida livre de doença invasiva (SLDi). Análise final pré-especificada de [[Sobrevida Global (SG)|sobrevida global (SG)]] com 11,3 anos de [[Seguimento Pós-Tratamento|seguimento]] mediano.
 
 ## Objetivos:
-Avaliar se a adição de pertuzumabe ao trastuzumabe e à quimioterapia adjuvante melhora os desfechos (SLDi e SG) em pacientes com câncer de mama HER2-positivo inicial, além de avaliar segurança cardíaca.
+Avaliar se a adição de pertuzumabe ao trastuzumabe e à quimioterapia adjuvante melhora os desfechos (SLDi e SG) em pacientes com câncer de mama [[HER2]]-positivo inicial, além de avaliar segurança cardíaca.
 
 ## Resultados e Impacto Clínico:
 

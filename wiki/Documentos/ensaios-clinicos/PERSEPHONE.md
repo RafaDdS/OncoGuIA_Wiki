@@ -15,7 +15,7 @@ Earl HM, Hiller L, Vallier AL, Loi S, McAdam K, Hughes-Davies L, et al. (2019)
 2019
 
 ## Delineamento (Métodos):
-Estudo de fase III, aberto, randomizado 1:1, multicêntrico de não-inferioridade (152 centros no Reino Unido; NCT00712140). Randomizou **4.089 pacientes** (2.045 para 12 meses e 2.044 para 6 meses; 1 excluída por randomização dupla) com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial [[HER2|HER2-positivo]], idade ≥18 anos e indicação clara de [[tratamento/quimioterapia/index|quimioterapia]], para receber 6 ou 12 meses de [[Trastuzumabe|trastuzumabe]] a cada 3 semanas (IV 8 mg/kg → 6 mg/kg ou SC 600 mg), em combinação com quimioterapia (concomitante ou sequencial). Endpoint primário: sobrevida livre de doença (SLD) por intenção de tratar, com margem de não-inferioridade de 3% para a SLD em 4 anos.
+Estudo de fase III, aberto, randomizado 1:1, multicêntrico de não-inferioridade (152 centros no Reino Unido; NCT00712140). Randomizou **4.089 pacientes** (2.045 para 12 meses e 2.044 para 6 meses; 1 excluída por randomização dupla) com [[Câncer de Mama (Visão Geral)|câncer de mama]] inicial [[Subtipo HER2-positivo|HER2-positivo]], idade ≥18 anos e indicação clara de [[tratamento/quimioterapia/index|quimioterapia]], para receber 6 ou 12 meses de [[Trastuzumabe|trastuzumabe]] a cada 3 semanas (IV 8 mg/kg → 6 mg/kg ou SC 600 mg), em combinação com quimioterapia (concomitante ou sequencial). Endpoint primário: sobrevida livre de doença (SLD) por intenção de tratar, com margem de não-inferioridade de 3% para a SLD em 4 anos.
 
 ## Objetivos:
 Determinar se 6 meses de trastuzumabe adjuvante são não-inferiores ao padrão de 12 meses em termos de sobrevida livre de doença, com potencial redução de toxicidade — em especial cardiotoxicidade — e de custos.
@@ -31,6 +31,6 @@ Demonstrou a não-inferioridade de 6 meses versus 12 meses de trastuzumabe adjuv
 
 ## Referências
 
-1. Earl HM; Hiller L; Vallier AL; Loi S; McAdam K; Hughes-Davies L; et al. 6 versus 12 months of adjuvant trastuzumab for HER2-positive early breast cancer (PERSEPHONE): 4-year disease-free survival results of a randomised phase 3 non-inferiority trial. Lancet. 2019;393(10191):2599-612. DOI: [10.1016/S0140-6736(19)30650-6](https://doi.org/10.1016/S0140-6736(19)30650-6)
+1. Earl HM; Hiller L; Vallier AL; Loi S; McAdam K; Hughes-Davies L; et al. 6 versus 12 months of adjuvant trastuzumab for [[HER2]]-positive early breast cancer (PERSEPHONE): 4-year disease-free survival results of a randomised phase 3 non-inferiority trial. Lancet. 2019;393(10191):2599-612. DOI: [10.1016/S0140-6736(19)30650-6](https://doi.org/10.1016/S0140-6736(19)30650-6)
 2. Joensuu H; Fraser J; Wildiers H; et al. Effect of Adjuvant Trastuzumab for a Duration of 9 Weeks vs 1 Year With Concomitant Chemotherapy for Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer (SOLD). JAMA Oncol. 2018;4(9):1199-206. DOI: [10.1001/jamaoncol.2018.1380](https://doi.org/10.1001/jamaoncol.2018.1380)
 3. Conte P; Frassoldati A; Bisagni G; et al. Nine weeks versus 1 year adjuvant trastuzumab in combination with chemotherapy (Short-HER). Ann Oncol. 2018;29(12):2328-33. DOI: [10.1093/annonc/mdy414](https://doi.org/10.1093/annonc/mdy414)

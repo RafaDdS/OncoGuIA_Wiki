@@ -29,4 +29,4 @@ Demonstrou que a inibição de PARP é um tratamento eficaz para pacientes com m
 
 ## Referências
 
-1. Tung NM; Robson ME; Ventz S; Santa-Maria CA; Nanda R; Marcom PK; et al. TBCRC 048: Phase II Study of Olaparib for Metastatic Breast Cancer and Mutations in Homologous Recombination-Related Genes. J Clin Oncol. 2020;38(36):4274-82. DOI: [10.1200/JCO.20.02151](https://doi.org/10.1200/JCO.20.02151)
+1. Tung NM; Robson ME; Ventz S; Santa-Maria CA; Nanda R; Marcom PK; et al. TBCRC 048: Phase II Study of Olaparib for Metastatic Breast Cancer and [[Mutação|Mutations]] in [[Reparo de DNA|Homologous Recombination]]-Related Genes. J Clin Oncol. 2020;38(36):4274-82. DOI: [10.1200/JCO.20.02151](https://doi.org/10.1200/JCO.20.02151)

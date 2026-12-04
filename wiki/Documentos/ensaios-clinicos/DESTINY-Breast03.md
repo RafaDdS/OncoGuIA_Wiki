@@ -9,10 +9,10 @@ status: "draft"
 # DESTINY-Breast03
 
 ## Delineamento (Métodos):
-Estudo randomizado de fase III, multicêntrico, aberto (NCT03529110), que comparou [[T-DXd (Trastuzumabe Deruxtecana)|trastuzumabe-deruxtecana]] (T-DXd) com [[T-DM1 (Trastuzumabe Emtansina)|T-DM1]] em **524 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] metastático [[HER2|HER2-positivo]] previamente tratadas com [[Trastuzumabe|trastuzumabe]] e taxano. Endpoint primário: [[Sobrevida Livre de Progressão (SLP)|sobrevida livre de progressão (SLP)]] por revisão central independente cega (BICR); endpoints secundários incluíram [[Sobrevida Global (SG)|sobrevida global (SG)]], taxa de resposta objetiva e segurança.
+Estudo randomizado de fase III, multicêntrico, aberto (NCT03529110), que comparou [[T-DXd (Trastuzumabe Deruxtecana)|trastuzumabe-deruxtecana]] (T-DXd) com [[T-DM1 (Trastuzumabe Emtansina)|T-DM1]] em **524 pacientes** com [[Câncer de Mama (Visão Geral)|câncer de mama]] metastático [[Subtipo HER2-positivo|HER2-positivo]] previamente tratadas com [[Trastuzumabe|trastuzumabe]] e taxano. Endpoint primário: [[Sobrevida Livre de Progressão (SLP)|sobrevida livre de progressão (SLP)]] por revisão central independente cega (BICR); endpoints secundários incluíram [[Sobrevida Global (SG)|sobrevida global (SG)]], taxa de resposta objetiva e segurança.
 
 ## Objetivos:
-Avaliar se T-DXd é superior a T-DM1 em eficácia e segurança na segunda linha do câncer de mama metastático HER2-positivo.
+Avaliar se T-DXd é superior a T-DM1 em eficácia e segurança na segunda linha do câncer de mama metastático [[HER2]]-positivo.
 
 ## Resultados e Impacto Clínico:
 

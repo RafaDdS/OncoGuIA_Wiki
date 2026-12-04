@@ -12,7 +12,7 @@ status: "draft"
 
 # Olaparibe
 
-O **olaparibe** (Lynparza) é o inibidor de PARP mais extensamente estudado e aprovado no [[Câncer de Mama (Visão Geral)|câncer de mama]]. Disponível em formulação oral, é indicado tanto no cenário adjuvante quanto no metastático para pacientes portadoras de mutação germinativa em [[BRCA1 - BRCA2|BRCA1/2]].
+O **olaparibe** (Lynparza) é o inibidor de PARP mais extensamente estudado e aprovado no [[Câncer de Mama (Visão Geral)|câncer de mama]]. Disponível em formulação oral, é indicado tanto no cenário adjuvante quanto no metastático para pacientes portadoras de [[Mutação|mutação]] germinativa em [[BRCA1 - BRCA2|BRCA1/2]].
 
 ## Evidências
 
